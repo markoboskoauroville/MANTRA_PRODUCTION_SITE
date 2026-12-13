@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mantra Production · film, sound, live streaming and apps</title>
+<title data-hr="Mantra Production · film, zvuk, prijenosi uživo i aplikacije">Mantra Production · film, sound, live streaming and apps</title>
 <meta name="description" content="Mantra Production is the production company of Marko Boško: film and video, sound and music, live streaming, and apps. Production, creative development and a private page for every client.">
 <link rel="canonical" href="https://mantraproduction.org/">
 <meta name="theme-color" content="#14110f">
@@ -32,6 +32,14 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 nav a{color:var(--ink2);text-decoration:none;margin-left:18px;font-size:15px}
 nav a:hover{color:var(--ink)}
 @media(max-width:640px){nav a.opt{display:none}}
+nav{display:flex;align-items:center}
+.lang{display:flex;align-items:center;margin:0 -8px 0 14px}
+.lang button{position:relative;-webkit-appearance:none;appearance:none;background:none;border:0;margin:0;cursor:pointer;height:44px;min-width:40px;padding:0 9px;font:650 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.14em;color:var(--ink3)}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{color:var(--ink)}
+.lang button[aria-pressed="true"]::after{content:"";position:absolute;left:9px;right:9px;bottom:9px;height:2px;border-radius:1px;background:var(--acc)}
+.lang i{width:1px;height:12px;background:var(--line)}
+.lang button:focus-visible{outline:2px solid var(--acc);outline-offset:-4px;border-radius:6px}
 .hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.1) 30%,var(--bg) 100%)}
@@ -77,12 +85,24 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--ink3);fo
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer a{color:var(--ink2)}
 </style>
+<script>
+/* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
+   Order: ?lang= in the address, then the choice remembered on this device, then a Croatian browser, else English. */
+(function(){var r=document.documentElement,K='mp_lang',ok=function(l){return l==='hr'||l==='en'},q=new URLSearchParams(location.search).get('lang'),s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+var lang=ok(q)?q:ok(s)?s:/^hr\b/i.test(navigator.language||'')?'hr':'en';if(ok(q)){try{localStorage.setItem(K,q)}catch(e){}}r.lang=lang;
+function apply(){var a=document.querySelectorAll('[data-hr]'),i;for(i=0;i<a.length;i++){if(a[i].getAttribute('data-en')===null)a[i].setAttribute('data-en',a[i].innerHTML);var v=a[i].getAttribute('data-'+lang);if(a[i].innerHTML!==v)a[i].innerHTML=v}
+var b=document.querySelectorAll('.lang button');for(i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].getAttribute('data-set')===lang?'true':'false')}
+function set(l){if(!ok(l)||l===lang)return;lang=l;r.lang=l;try{localStorage.setItem(K,l)}catch(e){}if(ok(q)){var u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}apply()}
+document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('.lang button'):null;if(t)set(t.getAttribute('data-set'))});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply()})();
+</script>
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Mantra Production</a>
-  <nav><a class="opt" href="#offer">What we offer</a><a class="opt" href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <nav><a class="opt" href="#offer" data-hr="Što nudimo">What we offer</a><a class="opt" href="#projects" data-hr="Projekti">Projects</a><a href="#contact" data-hr="Kontakt">Contact</a><span class="lang" role="group" aria-label="Jezik / Language"><button type="button" data-set="hr" lang="hr" aria-pressed="false" aria-label="Hrvatski">HR</button><i aria-hidden="true"></i><button type="button" data-set="en" lang="en" aria-pressed="true" aria-label="English">EN</button></span></nav>
 </div></header>
 
 <main>
@@ -90,87 +110,87 @@ footer a{color:var(--ink2)}
   <img src="/img/hero.jpg" alt="Marko Boško filming on location in Auroville" fetchpriority="high">
   <div class="wrap">
     <h1>Mantra Production</h1>
-    <p class="lede">Film and video, sound and music, live streaming, and the apps that make all of it work faster. Picture, sound and broadcast from one pair of hands.</p>
-    <a class="btn" href="#contact">Work with us</a><a class="btn ghost" href="#offer">What we offer</a>
+    <p class="lede" data-hr="Film i video, zvuk i glazba, prijenosi uživo te aplikacije uz koje sve to ide brže. Slika, zvuk i prijenos iz jednog para ruku.">Film and video, sound and music, live streaming, and the apps that make all of it work faster. Picture, sound and broadcast from one pair of hands.</p>
+    <a class="btn" href="#contact" data-hr="Radite s nama">Work with us</a><a class="btn ghost" href="#offer" data-hr="Što nudimo">What we offer</a>
   </div>
 </div>
 
 <section id="offer"><div class="wrap">
-  <p class="eyebrow">What we offer</p>
-  <h2>Everything a creator needs around their work</h2>
-  <p class="intro">For teachers, authors, artists and small brands who have a method, a book, a product or a stage, and want it filmed, edited, heard and shared well. Every service is separate and visible: you take what you need, you leave what you don't, and you pay only for what you take.</p>
+  <p class="eyebrow" data-hr="Što nudimo">What we offer</p>
+  <h2 data-hr="Sve što autoru treba oko njegova rada">Everything a creator needs around their work</h2>
+  <p class="intro" data-hr="Za učitelje, autore, umjetnike i male brendove koji imaju metodu, knjigu, proizvod ili pozornicu i žele da to bude dobro snimljeno, montirano, da se dobro čuje i dijeli. Svaka je usluga zasebna i vidljiva: uzmete ono što vam treba, ostavite ono što ne treba i platite samo ono što ste uzeli.">For teachers, authors, artists and small brands who have a method, a book, a product or a stage, and want it filmed, edited, heard and shared well. Every service is separate and visible: you take what you need, you leave what you don't, and you pay only for what you take.</p>
   <div class="grid">
-    <div class="card"><div class="pad"><div class="num">01</div><h3>Production</h3><p>Camera, edit, colour, sound, subtitles and exports. Lectures, talks, interviews and short films, with a before and after of every correction.</p></div></div>
-    <div class="card"><div class="pad"><div class="num">02</div><h3>Creative development</h3><p>Ideas, scripts and a content plan; highlights and reels for social media; B-roll concepts; a home studio set up for recording yourself.</p></div></div>
-    <div class="card"><div class="pad"><div class="num">03</div><h3>Product guidance</h3><p>A fresh look at your product (a book, a card deck, a method, a course): what to improve and how to present it.</p></div></div>
-    <div class="card"><div class="pad"><div class="num">04</div><h3>Your own client page</h3><p>A private page at <em>yourname</em>.mantraproduction.org: one conversation, a stream of what is done and what comes next, videos with subtitles, questionnaires and voice messages.</p></div></div>
-    <div class="card"><div class="pad"><div class="num">05</div><h3>Apps from your material</h3><p>Your cards, your book or your guided practices turned into simple phone apps, built and maintained by us, published under your own name.</p></div></div>
-    <div class="card"><div class="pad"><div class="num">06</div><h3>Live streaming and events</h3><p>Multicam capture, live stream setup, field audio, content for LED walls, and the aftermovie cut the same week.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">01</div><h3 data-hr="Produkcija">Production</h3><p data-hr="Kamera, montaža, boja, zvuk, titlovi i izvozi. Predavanja, govori, intervjui i kratki filmovi, uz prikaz prije i poslije svake korekcije.">Camera, edit, colour, sound, subtitles and exports. Lectures, talks, interviews and short films, with a before and after of every correction.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">02</div><h3 data-hr="Kreativni razvoj">Creative development</h3><p data-hr="Ideje, scenariji i plan sadržaja; isječci i reelovi za društvene mreže; koncepti za B-roll; kućni studio postavljen za samostalno snimanje.">Ideas, scripts and a content plan; highlights and reels for social media; B-roll concepts; a home studio set up for recording yourself.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">03</div><h3 data-hr="Savjetovanje o proizvodu">Product guidance</h3><p data-hr="Svjež pogled na vaš proizvod (knjigu, špil kartica, metodu, tečaj): što poboljšati i kako ga predstaviti.">A fresh look at your product (a book, a card deck, a method, a course): what to improve and how to present it.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">04</div><h3 data-hr="Vaša vlastita klijentska stranica">Your own client page</h3><p data-hr="Privatna stranica na adresi &lt;em&gt;vašeime&lt;/em&gt;.mantraproduction.org: jedan razgovor, tijek onoga što je gotovo i što slijedi, videozapisi s titlovima, upitnici i glasovne poruke.">A private page at <em>yourname</em>.mantraproduction.org: one conversation, a stream of what is done and what comes next, videos with subtitles, questionnaires and voice messages.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">05</div><h3 data-hr="Aplikacije iz vašeg materijala">Apps from your material</h3><p data-hr="Vaše kartice, vaša knjiga ili vaše vođene prakse pretvorene u jednostavne aplikacije za telefon, koje mi izrađujemo i održavamo, objavljene pod vašim imenom.">Your cards, your book or your guided practices turned into simple phone apps, built and maintained by us, published under your own name.</p></div></div>
+    <div class="card"><div class="pad"><div class="num">06</div><h3 data-hr="Prijenosi uživo i događaji">Live streaming and events</h3><p data-hr="Snimanje s više kamera, postavljanje prijenosa uživo, terenski zvuk, sadržaj za LED zidove i aftermovie montiran isti tjedan.">Multicam capture, live stream setup, field audio, content for LED walls, and the aftermovie cut the same week.</p></div></div>
   </div>
 </div></section>
 
 <section id="how"><div class="wrap">
-  <p class="eyebrow">How we work together</p>
-  <h2>Three ways, you choose</h2>
+  <p class="eyebrow" data-hr="Kako surađujemo">How we work together</p>
+  <h2 data-hr="Tri načina, vi birate">Three ways, you choose</h2>
   <div class="ways">
-    <div class="card"><div class="num">1</div><h3>Execution</h3><p>You bring the complete script and instructions; we film, edit and deliver exactly that.</p><div class="tag">Production</div></div>
-    <div class="card"><div class="num">2</div><h3>Production and creative direction</h3><p>We also develop the ideas and the scripts with you, and you approve them.</p><div class="tag">Production · Creative development</div></div>
-    <div class="card"><div class="num">3</div><h3>Full partnership</h3><p>Production, creative development, product guidance and your own client page, all in one place.</p><div class="tag">Everything</div></div>
+    <div class="card"><div class="num">1</div><h3 data-hr="Izvedba">Execution</h3><p data-hr="Vi donosite gotov scenarij i upute; mi snimamo, montiramo i isporučujemo upravo to.">You bring the complete script and instructions; we film, edit and deliver exactly that.</p><div class="tag" data-hr="Produkcija">Production</div></div>
+    <div class="card"><div class="num">2</div><h3 data-hr="Produkcija i kreativno vodstvo">Production and creative direction</h3><p data-hr="S vama razvijamo i ideje i scenarije, a vi ih odobravate.">We also develop the ideas and the scripts with you, and you approve them.</p><div class="tag" data-hr="Produkcija · Kreativni razvoj">Production · Creative development</div></div>
+    <div class="card"><div class="num">3</div><h3 data-hr="Potpuno partnerstvo">Full partnership</h3><p data-hr="Produkcija, kreativni razvoj, savjetovanje o proizvodu i vaša klijentska stranica, sve na jednom mjestu.">Production, creative development, product guidance and your own client page, all in one place.</p><div class="tag" data-hr="Sve">Everything</div></div>
   </div>
-  <p class="note">We start with a pilot. You see every finished piece in your own page as it is done, and at the end of the pilot you choose the way that suits you.</p>
+  <p class="note" data-hr="Počinjemo s pilotom. Svaki gotov dio vidite na svojoj stranici čim je završen, a na kraju pilota birate način koji vam odgovara.">We start with a pilot. You see every finished piece in your own page as it is done, and at the end of the pilot you choose the way that suits you.</p>
 </div></section>
 
 <section id="projects"><div class="wrap">
-  <p class="eyebrow">Projects</p>
-  <h2>Work already done</h2>
-  <p class="intro">A selection of films, events, music and apps made by Marko Boško and Mantra Production.</p>
+  <p class="eyebrow" data-hr="Projekti">Projects</p>
+  <h2 data-hr="Dosadašnji radovi">Work already done</h2>
+  <p class="intro" data-hr="Izbor filmova, događaja, glazbe i aplikacija koje su napravili Marko Boško i Mantra Production.">A selection of films, events, music and apps made by Marko Boško and Mantra Production.</p>
   <div class="grid proj">
-    <div class="card"><a href="https://vimeo.com/1228926762" target="_blank" rel="noopener"><div class="ph"><img src="/img/brainbrake.jpg" alt="Title card of The Brain Brake" loading="lazy"></div><div class="pad"><div class="kind">Film</div><h3>The Brain Brake</h3><p>A short educational film made for the Breakthrough Junior Challenge.</p></div></a></div>
-    <div class="card"><a href="https://www.youtube.com/watch?v=OK20qYipJAA" target="_blank" rel="noopener"><div class="ph"><img src="/img/sriyantra.jpg" alt="Frame of the Sri Yantra animation" loading="lazy"></div><div class="pad"><div class="kind">Animation</div><h3>Sri Yantra animation</h3><p>An animated Sri Yantra sequence for Wadhwani.</p></div></a></div>
-    <div class="card"><a href="https://www.youtube.com/watch?v=2fgcLqdYQpU" target="_blank" rel="noopener"><div class="ph"><img src="/img/theend.jpg" alt="Frame of the film The End" loading="lazy"></div><div class="pad"><div class="kind">Short film · editing</div><h3>The End</h3><p>A one minute film by Darko Duda. First prize at the Croatian Minute Movie Cup, Požega 2002.</p></div></a></div>
-    <div class="card"><a href="https://ples-duse.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/plesduse.jpg" alt="Ples Duše, Dance of the Soul" loading="lazy"></div><div class="pad"><div class="kind">Event</div><h3>Ples Duše · Dance of the Soul</h3><p>A two day movement and sound healing event in Zadar: production, trilingual website, registration and payment, music direction.</p></div></a></div>
-    <div class="card"><a href="https://room.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/room.jpg" alt="Mantra Meditation Room" loading="lazy"></div><div class="pad"><div class="kind">Music · app</div><h3>Mantra Meditation Room</h3><p>A meditation app on Marko's chakra toning: choose your sound and a ball of colour breathes with it. Free.</p></div></a></div>
-    <div class="card"><a href="https://manualcamera.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/manualcamera.jpg" alt="A phone as a broadcast camera at a concert" loading="lazy"></div><div class="pad"><div class="kind">Live · app</div><h3>Manual Camera (Mantra)</h3><p>An Android app that turns a phone into a broadcast camera with NDI out, steered from a second phone or tablet.</p></div></a></div>
-    <div class="card"><a href="https://webcamrecorder.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/webcamrecorder.jpg" alt="Webcam Recorder in use" loading="lazy"></div><div class="pad"><div class="kind">Recording · app</div><h3>Webcam Recorder (Mantra)</h3><p>Any camera on the Mac, sound from any input, and one key that records with time code. Free.</p></div></a></div>
-    <div class="card"><a href="https://mpa.markobosko.org" target="_blank" rel="noopener"><div class="ph empty">Mantreshwar Percussions Academy</div><div class="pad"><div class="kind">Teaching · rhythm</div><h3>MPA Academy</h3><p>Online frame drum lessons, with an exercise lab for rhythms, accents and speeds.</p></div></a></div>
-    <div class="card"><a href="https://suno.com/@mantreshvar" target="_blank" rel="noopener"><div class="ph empty">Mantreshvar on Suno</div><div class="pad"><div class="kind">Music</div><h3>Mantreshvar</h3><p>Original tracks written and produced with AI, alongside DJ Mantra's world organic house sets.</p></div></a></div>
+    <div class="card"><a href="https://vimeo.com/1228926762" target="_blank" rel="noopener"><div class="ph"><img src="/img/brainbrake.jpg" alt="Title card of The Brain Brake" loading="lazy"></div><div class="pad"><div class="kind">Film</div><h3>The Brain Brake</h3><p data-hr="Kratki obrazovni film napravljen za Breakthrough Junior Challenge.">A short educational film made for the Breakthrough Junior Challenge.</p></div></a></div>
+    <div class="card"><a href="https://www.youtube.com/watch?v=OK20qYipJAA" target="_blank" rel="noopener"><div class="ph"><img src="/img/sriyantra.jpg" alt="Frame of the Sri Yantra animation" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Animacija">Animation</div><h3 data-hr="Animacija Sri Yantre">Sri Yantra animation</h3><p data-hr="Animirana sekvenca Sri Yantre za Wadhwani.">An animated Sri Yantra sequence for Wadhwani.</p></div></a></div>
+    <div class="card"><a href="https://www.youtube.com/watch?v=2fgcLqdYQpU" target="_blank" rel="noopener"><div class="ph"><img src="/img/theend.jpg" alt="Frame of the film The End" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Kratki film · montaža">Short film · editing</div><h3>The End</h3><p data-hr="Jednominutni film Darka Dude. Prva nagrada na Croatian Minute Movie Cupu, Požega 2002.">A one minute film by Darko Duda. First prize at the Croatian Minute Movie Cup, Požega 2002.</p></div></a></div>
+    <div class="card"><a href="https://ples-duse.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/plesduse.jpg" alt="Ples Duše, Dance of the Soul" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Događaj">Event</div><h3 data-hr="Ples Duše">Ples Duše · Dance of the Soul</h3><p data-hr="Dvodnevni događaj pokreta i iscjeljivanja zvukom u Zadru: produkcija, trojezična web-stranica, prijave i plaćanje, glazbeno vodstvo.">A two day movement and sound healing event in Zadar: production, trilingual website, registration and payment, music direction.</p></div></a></div>
+    <div class="card"><a href="https://room.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/room.jpg" alt="Mantra Meditation Room" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Glazba · aplikacija">Music · app</div><h3>Mantra Meditation Room</h3><p data-hr="Aplikacija za meditaciju na Markovo toniranje čakri: odaberite svoj zvuk i kugla boje diše s njim. Besplatno.">A meditation app on Marko's chakra toning: choose your sound and a ball of colour breathes with it. Free.</p></div></a></div>
+    <div class="card"><a href="https://manualcamera.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/manualcamera.jpg" alt="A phone as a broadcast camera at a concert" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Uživo · aplikacija">Live · app</div><h3>Manual Camera (Mantra)</h3><p data-hr="Android aplikacija koja telefon pretvara u kameru za prijenos s NDI izlazom, upravljanu s drugog telefona ili tableta.">An Android app that turns a phone into a broadcast camera with NDI out, steered from a second phone or tablet.</p></div></a></div>
+    <div class="card"><a href="https://webcamrecorder.markobosko.org" target="_blank" rel="noopener"><div class="ph"><img src="/img/webcamrecorder.jpg" alt="Webcam Recorder in use" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Snimanje · aplikacija">Recording · app</div><h3>Webcam Recorder (Mantra)</h3><p data-hr="Bilo koja kamera na Macu, zvuk s bilo kojeg ulaza i jedna tipka koja snima s vremenskim kodom. Besplatno.">Any camera on the Mac, sound from any input, and one key that records with time code. Free.</p></div></a></div>
+    <div class="card"><a href="https://mpa.markobosko.org" target="_blank" rel="noopener"><div class="ph empty">Mantreshwar Percussions Academy</div><div class="pad"><div class="kind" data-hr="Poučavanje · ritam">Teaching · rhythm</div><h3>MPA Academy</h3><p data-hr="Online satovi okvirnog bubnja, s laboratorijem vježbi za ritmove, naglaske i brzine.">Online frame drum lessons, with an exercise lab for rhythms, accents and speeds.</p></div></a></div>
+    <div class="card"><a href="https://suno.com/@mantreshvar" target="_blank" rel="noopener"><div class="ph empty" data-hr="Mantreshvar na Sunu">Mantreshvar on Suno</div><div class="pad"><div class="kind" data-hr="Glazba">Music</div><h3>Mantreshvar</h3><p data-hr="Autorske skladbe napisane i producirane uz AI, uz world organic house setove DJ-a Mantre.">Original tracks written and produced with AI, alongside DJ Mantra's world organic house sets.</p></div></a></div>
   </div>
 </div></section>
 
 <section id="live"><div class="wrap live">
   <img src="/img/live.jpg" alt="Live stream desk at an event" loading="lazy">
   <div>
-    <p class="eyebrow">Live</p>
-    <h2>Mantra Production live</h2>
-    <p class="intro">Concerts, talks and events streamed in top quality, with one person covering picture, sound and delivery.</p>
-    <a class="btn" href="https://stream.mantraproduction.org">Watch live</a>
+    <p class="eyebrow" data-hr="Uživo">Live</p>
+    <h2 data-hr="Mantra Production uživo">Mantra Production live</h2>
+    <p class="intro" data-hr="Koncerti, predavanja i događaji u prijenosu vrhunske kvalitete, a sliku, zvuk i isporuku pokriva jedna osoba.">Concerts, talks and events streamed in top quality, with one person covering picture, sound and delivery.</p>
+    <a class="btn" href="https://stream.mantraproduction.org" data-hr="Gledajte uživo">Watch live</a>
   </div>
 </div></section>
 
 <section id="about"><div class="wrap bio">
   <img src="/img/marko.jpg" alt="Marko Boško" loading="lazy" width="600" height="678">
   <div>
-    <p class="eyebrow">Who is behind it</p>
+    <p class="eyebrow" data-hr="Tko stoji iza svega">Who is behind it</p>
     <h2>Marko Boško</h2>
-    <p><b>Video editor</b> · filmmaker · sound engineer · percussionist · DJ · yoga and rhythm teacher.</p>
-    <p>Twenty seven years of cutting, mixing and shipping under deadline. Seventeen years of daily editing to a fixed transmission time at Nova TV and RTL Croatia, after starting as a radio technician and disc jockey at Kanal Ri in 1998. Seven years of documentary and event work in Auroville, south India, and four festival awards for picture and sound editing.</p>
-    <p>On stage as DJ Mantra and as a frame drum player, and the author of a full set of his own software tools that make editing, sound and delivery faster. Based in Zagreb and Auroville, ready to travel.</p>
-    <div class="stats"><div><b>27</b><span>years in production</span></div><div><b>2</b><span>national broadcasters</span></div><div><b>4</b><span>festival awards</span></div><div><b>7</b><span>years in Auroville</span></div></div>
-    <p><a href="https://markobosko.org">Full CV at markobosko.org</a></p>
+    <p data-hr="&lt;b&gt;Montažer&lt;/b&gt; · filmaš · ton-majstor · udaraljkaš · DJ · učitelj joge i ritma."><b>Video editor</b> · filmmaker · sound engineer · percussionist · DJ · yoga and rhythm teacher.</p>
+    <p data-hr="Dvadeset sedam godina montaže, miksanja i isporuke pod rokom. Sedamnaest godina svakodnevne montaže do zadanog termina emitiranja na Novoj TV i RTL-u Hrvatska, nakon početka kao radijski tehničar i disk-džokej na Kanalu Ri 1998. Sedam godina dokumentarnog rada i rada na događajima u Aurovilleu u južnoj Indiji te četiri festivalske nagrade za montažu slike i zvuka.">Twenty seven years of cutting, mixing and shipping under deadline. Seventeen years of daily editing to a fixed transmission time at Nova TV and RTL Croatia, after starting as a radio technician and disc jockey at Kanal Ri in 1998. Seven years of documentary and event work in Auroville, south India, and four festival awards for picture and sound editing.</p>
+    <p data-hr="Na pozornici kao DJ Mantra i kao svirač okvirnog bubnja te autor cijelog kompleta vlastitih softverskih alata koji montažu, zvuk i isporuku čine bržima. Živi i radi u Zagrebu i Aurovilleu, spreman putovati.">On stage as DJ Mantra and as a frame drum player, and the author of a full set of his own software tools that make editing, sound and delivery faster. Based in Zagreb and Auroville, ready to travel.</p>
+    <div class="stats"><div><b>27</b><span data-hr="godina u produkciji">years in production</span></div><div><b>2</b><span data-hr="nacionalne televizije">national broadcasters</span></div><div><b>4</b><span data-hr="festivalske nagrade">festival awards</span></div><div><b>7</b><span data-hr="godina u Aurovilleu">years in Auroville</span></div></div>
+    <p><a href="https://markobosko.org" data-hr="Cijeli životopis na markobosko.org">Full CV at markobosko.org</a></p>
   </div>
 </div></section>
 
 <section id="contact" class="contact"><div class="wrap">
-  <p class="eyebrow">Contact</p>
-  <h2>Tell us what you are making</h2>
-  <p class="intro">A short message is enough: what you have, what you would like, and by when.</p>
+  <p class="eyebrow" data-hr="Kontakt">Contact</p>
+  <h2 data-hr="Recite nam što stvarate">Tell us what you are making</h2>
+  <p class="intro" data-hr="Dovoljna je kratka poruka: što imate, što biste željeli i do kada.">A short message is enough: what you have, what you would like, and by when.</p>
   <a class="btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;?subject=Mantra%20Production">&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;</a>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <span>© 2026 Mantra Productions</span>
-  <span><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;">&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;</a> · Zagreb, Croatia &amp; Auroville, India · <a href="https://markobosko.org">markobosko.org</a></span>
+  <span><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;">&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;</a><span data-hr=" · Zagreb, Hrvatska i Auroville, Indija · "> · Zagreb, Croatia &amp; Auroville, India · </span><a href="https://markobosko.org">markobosko.org</a></span>
 </div></footer>
 </body>
 </html>
