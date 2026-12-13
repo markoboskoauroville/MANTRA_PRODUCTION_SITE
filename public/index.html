@@ -6,7 +6,8 @@
 <title data-hr="Mantra Production · film, zvuk, prijenosi uživo i aplikacije">Mantra Production · film, sound, live streaming and apps</title>
 <meta name="description" content="Mantra Production is the production company of Marko Boško: film and video, sound and music, live streaming, and apps. Production, creative development and a private page for every client.">
 <link rel="canonical" href="https://mantraproduction.org/">
-<meta name="theme-color" content="#14110f">
+<meta name="theme-color" content="#0f0d0b">
+<link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mantra Production">
 <meta property="og:title" content="Mantra Production · film, sound, live streaming and apps">
@@ -18,72 +19,168 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
-:root{--bg:#14110f;--surf:#1d1916;--line:#2e2823;--ink:#f3ece4;--ink2:#bfb3a6;--ink3:#8c8075;--acc:#e9853b;--r:14px;--maxw:1080px}
+/* Mantra Production. The design language of the stream site (v3, 13.12.2026): warm black, cream ink, champagne gold, one sans
+   family (no serif), weight contrast (200 display against 600 capitals), hairlines instead of boxes.
+   TWO LAYOUTS, each designed on its own: 1. what both share   2. DESKTOP, from 761 px   3. PHONE, up to 760 px. */
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/hanken-grotesk-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/hanken-grotesk-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* ───────── 1. shared ───────── */
+:root{--bg:#0f0d0b;--bg2:#171411;--ink:#f3ecdf;--ink2:#bdb1a0;--ink3:#8f8474;--gold:#d4ad5a;--gold2:#e9d3a0;
+  --line:rgba(233,211,160,.16);--line2:rgba(233,211,160,.34);--sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--acc)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
-header.top{position:sticky;top:0;z-index:5;background:rgba(20,17,15,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:.02em}
-.brand img{width:30px;height:30px}
-nav a{color:var(--ink2);text-decoration:none;margin-left:18px;font-size:15px}
-nav a:hover{color:var(--ink)}
-@media(max-width:640px){nav a.opt{display:none}}
+a{color:var(--gold2);text-decoration:underline;text-decoration-color:var(--line2);text-decoration-thickness:1px;text-underline-offset:4px;transition:color .2s,text-decoration-color .2s}
+a:hover{color:#fff;text-decoration-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+::selection{background:rgba(212,173,90,.35)}
+.wrap{margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:rgba(15,13,11,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;white-space:nowrap;font:600 11.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase}
+.brand svg{width:24px;height:24px;flex:none;fill:var(--gold)}
 nav{display:flex;align-items:center}
-.lang{display:flex;align-items:center;margin:0 -8px 0 14px}
-.lang button{position:relative;-webkit-appearance:none;appearance:none;background:none;border:0;margin:0;cursor:pointer;height:44px;min-width:40px;padding:0 9px;font:650 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.14em;color:var(--ink3)}
+nav a{color:var(--ink2);text-decoration:none;font:600 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+nav a:hover{color:var(--ink)}
+.lang{display:flex;align-items:center;margin-right:-8px}
+.lang button{position:relative;-webkit-appearance:none;appearance:none;background:none;border:0;margin:0;cursor:pointer;height:44px;min-width:40px;padding:0 8px 0 10px;font:600 11.5px/1 var(--sans);letter-spacing:.2em;color:var(--ink3);transition:color .2s}
 .lang button:hover{color:var(--ink)}
-.lang button[aria-pressed="true"]{color:var(--ink)}
-.lang button[aria-pressed="true"]::after{content:"";position:absolute;left:9px;right:9px;bottom:9px;height:2px;border-radius:1px;background:var(--acc)}
-.lang i{width:1px;height:12px;background:var(--line)}
-.lang button:focus-visible{outline:2px solid var(--acc);outline-offset:-4px;border-radius:6px}
-.hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.1) 30%,var(--bg) 100%)}
-.hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
-h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin:0 0 14px;letter-spacing:-.01em}
-.lede{font-size:clamp(17px,2.2vw,21px);color:var(--ink2);max-width:640px;margin:0 0 26px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--acc);color:#1a120b;font-weight:650;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:10px}
-section{padding:64px 0;border-top:1px solid var(--line)}
-.eyebrow{color:var(--acc);text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:650;margin:0 0 8px}
-h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 0 14px}
-.intro{color:var(--ink2);max-width:700px;margin:0 0 34px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
-.card .pad{padding:18px 20px 20px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--ink2);font-size:15px}
-.num{color:var(--acc);font:600 13px ui-monospace,monospace;margin-bottom:8px}
-.ways{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));counter-reset:w}
-.ways .card{padding:22px}
-.ways .tag{font-size:13px;color:var(--ink3);margin-top:10px}
-.note{margin-top:22px;color:var(--ink2);max-width:760px}
-.proj .ph{aspect-ratio:16/9;background:#241f1b;overflow:hidden}
-.proj .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.proj a:hover .ph img{transform:scale(1.03)}
+.lang button[aria-pressed="true"]{color:var(--gold2)}
+.lang button[aria-pressed="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:9px;height:1px;background:var(--gold)}
+.lang i{width:1px;height:12px;background:var(--line2)}
+.hero{position:relative;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,11,.15) 20%,rgba(15,13,11,.55) 62%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+h1{font-weight:200;letter-spacing:-.04em;line-height:.98;margin:0;text-wrap:balance}
+h2{font-weight:300;letter-spacing:-.025em;line-height:1.1;margin:0;text-wrap:balance}
+h3{font-weight:400;letter-spacing:-.01em;line-height:1.25;margin:0}
+.lede{font-weight:300;color:var(--ink);line-height:1.55;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:999px;border:1px solid var(--gold2);background:var(--gold2);color:#1a140a;font:600 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:#f6e6bd;border-color:#f6e6bd;color:#1a140a}
+.btn.ghost{background:transparent;border-color:var(--line2);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--gold);color:#fff;background:transparent}
+section{border-top:1px solid var(--line)}
+.eyebrow{display:flex;align-items:center;gap:16px;margin:0;color:var(--gold);font:600 11.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--gold);flex:none}
+.intro,.note{color:var(--ink2);margin:0}
+.card{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.card p{margin:0;color:var(--ink2);font-size:15.5px;line-height:1.65}
+.num{color:var(--gold);font:600 11.5px/1 var(--sans);letter-spacing:.26em;font-variant-numeric:tabular-nums}
+.ways .num{font:200 56px/.8 var(--sans);letter-spacing:-.04em;color:var(--ink)}
+.ways .tag{font:600 11px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink3)}
+.proj .card{border-top:0}
 .proj a{color:inherit;text-decoration:none;display:flex;flex-direction:column;height:100%}
-.proj .kind{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
-.proj .ph.empty{display:flex;align-items:center;justify-content:center;color:var(--ink3);font-size:13px}
-.live{display:grid;gap:28px;grid-template-columns:1fr 1fr;align-items:center}
-.live img{border-radius:var(--r);width:100%}
-@media(max-width:760px){.live{grid-template-columns:1fr}}
-.bio{display:grid;gap:30px;grid-template-columns:220px 1fr;align-items:start}
-.bio img{border-radius:var(--r);width:100%}
-@media(max-width:640px){.bio{grid-template-columns:1fr}.bio img{max-width:200px}}
-.bio p{color:var(--ink2);margin:0 0 12px}
-.bio p.eyebrow{color:var(--acc);margin-bottom:8px}
-.stats{display:flex;flex-wrap:wrap;gap:26px;margin:18px 0 6px}
-.stats b{display:block;font-size:28px;color:var(--ink)}
-.stats span{color:var(--ink3);font-size:14px}
+.proj .ph{aspect-ratio:16/9;background:var(--bg2);overflow:hidden;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.proj .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.proj a:hover .ph img{transform:scale(1.03)}
+.proj .ph.empty{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--ink3);font:600 11px/1.6 var(--sans);letter-spacing:.2em;text-transform:uppercase;box-shadow:0 0 0 1px var(--line)}
+.proj .kind{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.proj h3{font-weight:300;letter-spacing:-.02em}
+.live>img,.bio>img{border-radius:3px;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06);width:100%}
+.bio p{color:var(--ink2);margin:0 0 16px}
+.bio p b{color:var(--ink);font-weight:600}
+.bio p.eyebrow{color:var(--gold);margin:0}
+.stats{display:grid;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats b{display:block;font:200 56px/.8 var(--sans);letter-spacing:-.04em;color:var(--ink)}
+.stats span{display:block;font:600 11px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
 .contact{text-align:center}
+.contact .eyebrow{justify-content:center}
+.contact .eyebrow::after{content:"";width:32px;height:1px;background:var(--gold);flex:none}
 .contact .intro{margin-left:auto;margin-right:auto}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--ink3);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.contact .btn{text-transform:none;letter-spacing:.04em;font-size:15px}
+footer{border-top:1px solid var(--line);color:var(--ink3);font-size:13px;letter-spacing:.04em}
 footer a{color:var(--ink2)}
+/* ───────── 2. DESKTOP (from 761 px) ───────── */
+@media (min-width:761px){
+  :root{--pad:clamp(32px,4.5vw,64px)}
+  .wrap{max-width:1240px;padding:0 var(--pad)}
+  header.top .wrap{height:72px}
+  nav a{margin-left:32px}
+  .lang{margin-left:28px}
+  .hero{min-height:min(86vh,860px)}
+  .hero .wrap{padding-bottom:clamp(64px,8vw,104px)}
+  h1{font-size:clamp(56px,8.4vw,128px);margin-bottom:28px}
+  .lede{font-size:clamp(19px,1.8vw,24px);max-width:27em;margin-bottom:40px}
+  .btn.ghost{margin-left:12px}
+  section{padding:clamp(72px,9vw,128px) 0}
+  .eyebrow{margin-bottom:24px}
+  h2{font-size:clamp(34px,4.2vw,58px);margin-bottom:24px;max-width:16em}
+  .intro{max-width:38em;margin-bottom:clamp(48px,5vw,72px);font-size:18px}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(32px,4vw,64px)}
+  .grid .card{padding:28px 0 44px}
+  .card .num{margin-bottom:20px}
+  .card h3{font-size:22px;margin-bottom:10px}
+  .ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(32px,4vw,64px)}
+  .ways .card{padding:32px 0 0}
+  .ways .num{margin-bottom:28px}
+  .ways .tag{margin-top:20px}
+  .note{max-width:38em;margin-top:56px;font-size:18px;color:var(--ink)}
+  .proj{gap:56px clamp(32px,4vw,64px)}
+  .proj .card{padding:0}
+  .proj .pad{padding:20px 0 0}
+  .proj .kind{margin-bottom:12px}
+  .proj h3{font-size:26px;margin-bottom:8px}
+  .live{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,6vw,96px);align-items:center}
+  .live h2{margin-bottom:20px}.live .intro{margin-bottom:36px}
+  .bio{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(48px,6vw,96px);align-items:start}
+  .bio>img{position:sticky;top:104px}
+  .bio h2{margin-bottom:28px}
+  .stats{grid-template-columns:repeat(4,1fr);margin:40px 0 32px;padding:28px 0}
+  .stats div{padding:0 0 0 28px;border-left:1px solid var(--line)}
+  .stats div:first-child{padding-left:0;border-left:0}
+  .stats span{margin-top:16px}
+  .contact h2{max-width:none;font-size:clamp(40px,5.4vw,76px);font-weight:200;letter-spacing:-.035em}
+  .contact .intro{margin-bottom:40px}
+  .contact .btn{height:56px;padding:0 36px}
+  footer{padding:32px 0 48px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px}
+}
+/* ───────── 3. PHONE (up to 760 px): one column in its own order, buttons full width under the thumb ───────── */
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  header.top .wrap{height:56px}
+  .brand{font-size:10.5px;letter-spacing:.2em;gap:10px}
+  nav a{display:none}                               /* the sections follow in one column; Contact is the hero's first button */
+  .hero{min-height:calc(100svh - 56px);min-height:calc(100vh - 56px)}
+  .hero .wrap{padding-bottom:28px}
+  h1{font-size:clamp(46px,14.5vw,64px);font-weight:200;margin-bottom:20px}
+  .lede{font-size:18px;margin-bottom:28px}
+  .hero .btn{display:flex;width:100%;height:52px}
+  .hero .btn.ghost{margin-top:12px}
+  section{padding:64px 0}
+  .eyebrow{margin-bottom:20px}
+  h2{font-size:clamp(30px,8.6vw,38px);margin-bottom:20px}
+  .intro{margin-bottom:36px}
+  .grid .card{padding:24px 0 28px}
+  .card .num{margin-bottom:14px}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .ways .card{display:grid;grid-template-columns:56px 1fr;column-gap:8px;padding:28px 0}
+  .ways .card>*{grid-column:2}
+  .ways .num{grid-column:1;grid-row:1 / span 3;font-size:48px;padding-top:6px}
+  .ways h3{margin-bottom:8px}
+  .ways .tag{margin-top:14px}
+  .note{margin-top:8px;padding-top:28px;border-top:1px solid var(--line);color:var(--ink)}
+  .proj{display:flex;flex-direction:column;gap:44px}
+  .proj .card{padding:0}
+  .proj .pad{padding:16px 0 0}
+  .proj .kind{margin-bottom:10px}
+  .proj h3{font-size:25px;margin-bottom:6px}
+  .live>img{margin-bottom:36px}
+  .live .intro{margin-bottom:28px}
+  .live .btn,.contact .btn{display:flex;width:100%;height:52px}
+  .bio>img{margin-bottom:36px}
+  .stats{grid-template-columns:1fr 1fr;margin:32px 0 28px}
+  .stats div{padding:24px 0 22px 20px;border-left:1px solid var(--line)}
+  .stats div:nth-child(odd){padding-left:0;border-left:0}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+  .stats b{font-size:52px}
+  .stats span{margin-top:14px}
+  .contact h2{font-size:clamp(34px,10vw,44px);font-weight:200}
+  footer{padding:32px 0 44px;text-align:center}
+  footer .wrap{display:flex;flex-direction:column;gap:12px}
+}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -101,7 +198,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <body>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Mantra Production</a>
+  <a class="brand" href="/"><svg viewBox="-37 -954 962 962" aria-hidden="true"><path transform="scale(1,-1)" d="M502 816Q502 837 516.5 851.5Q531 866 552 866Q572 866 587.0 851.5Q602 837 602 816Q602 795 587.0 780.5Q572 766 552 766Q531 766 516.5 780.5Q502 795 502 816ZM759 833Q736 732 682.5 690.5Q629 649 553 649Q481 649 427.0 693.5Q373 738 339 833L408 856Q434 786 468.0 751.0Q502 716 555 716Q613 716 641.5 753.5Q670 791 686 858ZM470 218Q470 148 424.5 114.0Q379 80 312 80Q226 80 159.0 144.0Q92 208 29 356L100 382Q143 276 193.0 214.5Q243 153 305 153Q343 153 367.0 170.5Q391 188 391 227Q391 264 370.5 293.0Q350 322 318 347Q291 342 260 341L255 411Q323 413 351.5 435.0Q380 457 380 494Q380 530 356.5 546.0Q333 562 302 562Q265 562 235.0 552.0Q205 542 171 525L146 594Q172 608 210.5 620.0Q249 632 298 632Q376 632 417.5 593.0Q459 554 459 495Q459 455 440.5 423.0Q422 391 385 370Q401 356 415.5 350.0Q430 344 446 344Q466 344 482.0 355.5Q498 367 516 396L546 443Q581 499 616.0 523.0Q651 547 705 547Q743 547 778.0 528.5Q813 510 835.5 470.5Q858 431 858 368Q858 287 810.5 239.0Q763 191 683 191Q637 191 603.0 208.5Q569 226 537 254L586 307Q609 286 632.0 274.0Q655 262 686 262Q721 262 749.5 288.5Q778 315 778 369Q778 421 756.5 448.5Q735 476 702 476Q674 476 654.0 459.0Q634 442 610 401L583 357Q561 320 532.5 297.0Q504 274 457 274Q470 246 470 218Z"/></svg>Mantra Production</a>
   <nav><a class="opt" href="#offer" data-hr="Što nudimo">What we offer</a><a class="opt" href="#projects" data-hr="Projekti">Projects</a><a href="#contact" data-hr="Kontakt">Contact</a><span class="lang" role="group" aria-label="Jezik / Language"><button type="button" data-set="hr" lang="hr" aria-pressed="false" aria-label="Hrvatski">HR</button><i aria-hidden="true"></i><button type="button" data-set="en" lang="en" aria-pressed="true" aria-label="English">EN</button></span></nav>
 </div></header>
 
