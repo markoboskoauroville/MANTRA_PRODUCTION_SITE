@@ -181,6 +181,37 @@ footer a{color:var(--ink2)}
   footer{padding:32px 0 44px;text-align:center}
   footer .wrap{display:flex;flex-direction:column;gap:12px}
 }
+/* Concepts and studio consultation (14.12.2026) */
+.proj .nolink{color:inherit;display:flex;flex-direction:column;height:100%}
+.note.small{font-size:13px;color:var(--ink3);margin-top:28px}
+.cons{display:grid;gap:56px}
+.cons .kind{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:20px 0 10px}
+.cons h3{font-weight:300;letter-spacing:-.02em;font-size:24px;margin-bottom:8px}
+.cons p{margin:0;color:var(--ink2);font-size:15.5px;line-height:1.65}
+.cpics{display:grid;gap:10px}
+.cpics.two{grid-template-columns:1fr 1fr}
+.cpics img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.gear{margin-top:16px;border-top:1px solid var(--line)}
+.gear summary{cursor:pointer;list-style:none;padding:14px 0;font:600 11px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.gear summary::-webkit-details-marker{display:none}
+.gear summary::after{content:" +";color:var(--gold)}
+.gear[open] summary::after{content:" \2212"}
+.gear h4{margin:14px 0 4px;font:600 10px/1.6 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink3)}
+.gear ul,.track ul{list-style:none;margin:0;padding:0}
+.gear li{display:flex;gap:12px;justify-content:space-between;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink)}
+.gear li .sh{flex:none;display:flex;gap:12px}
+.gear li .sh a{font:600 9.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:3px}
+.gear li .sh a.aff{color:var(--gold2);border-bottom-color:var(--gold)}
+.gear li .sh a:hover{color:#fff;border-bottom-color:var(--gold)}
+.track{margin-top:clamp(48px,6vw,80px);max-width:44em}
+.track h3{font-weight:300;letter-spacing:-.02em;font-size:26px;margin-bottom:16px}
+.track li{display:grid;grid-template-columns:minmax(0,13em) 1fr;gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.track li b{font-weight:400;color:var(--ink)}
+.track li span{color:var(--ink2)}
+.book{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:clamp(40px,5vw,64px)}
+.book .note{max-width:30em;font-size:15px}
+@media (min-width:761px){.cons{grid-template-columns:1fr 1fr;gap:56px clamp(32px,4vw,64px);align-items:start}}
+@media (max-width:760px){.cons{gap:48px}.cons h3{font-size:22px}.gear li{font-size:13.5px}.track li{grid-template-columns:1fr}.book .btn{display:flex;width:100%;height:52px}}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -199,7 +230,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <header class="top"><div class="wrap">
   <a class="brand" href="/"><svg viewBox="-37 -954 962 962" aria-hidden="true"><path transform="scale(1,-1)" d="M502 816Q502 837 516.5 851.5Q531 866 552 866Q572 866 587.0 851.5Q602 837 602 816Q602 795 587.0 780.5Q572 766 552 766Q531 766 516.5 780.5Q502 795 502 816ZM759 833Q736 732 682.5 690.5Q629 649 553 649Q481 649 427.0 693.5Q373 738 339 833L408 856Q434 786 468.0 751.0Q502 716 555 716Q613 716 641.5 753.5Q670 791 686 858ZM470 218Q470 148 424.5 114.0Q379 80 312 80Q226 80 159.0 144.0Q92 208 29 356L100 382Q143 276 193.0 214.5Q243 153 305 153Q343 153 367.0 170.5Q391 188 391 227Q391 264 370.5 293.0Q350 322 318 347Q291 342 260 341L255 411Q323 413 351.5 435.0Q380 457 380 494Q380 530 356.5 546.0Q333 562 302 562Q265 562 235.0 552.0Q205 542 171 525L146 594Q172 608 210.5 620.0Q249 632 298 632Q376 632 417.5 593.0Q459 554 459 495Q459 455 440.5 423.0Q422 391 385 370Q401 356 415.5 350.0Q430 344 446 344Q466 344 482.0 355.5Q498 367 516 396L546 443Q581 499 616.0 523.0Q651 547 705 547Q743 547 778.0 528.5Q813 510 835.5 470.5Q858 431 858 368Q858 287 810.5 239.0Q763 191 683 191Q637 191 603.0 208.5Q569 226 537 254L586 307Q609 286 632.0 274.0Q655 262 686 262Q721 262 749.5 288.5Q778 315 778 369Q778 421 756.5 448.5Q735 476 702 476Q674 476 654.0 459.0Q634 442 610 401L583 357Q561 320 532.5 297.0Q504 274 457 274Q470 246 470 218Z"/></svg>Mantra Production</a>
-  <nav><a class="opt" href="#offer" data-hr="Što nudimo">What we offer</a><a class="opt" href="#projects" data-hr="Projekti">Projects</a><a href="#contact" data-hr="Kontakt">Contact</a><span class="lang" role="group" aria-label="Jezik / Language"><button type="button" data-set="hr" lang="hr" aria-pressed="false" aria-label="Hrvatski">HR</button><i aria-hidden="true"></i><button type="button" data-set="en" lang="en" aria-pressed="true" aria-label="English">EN</button></span></nav>
+  <nav><a class="opt" href="#offer" data-hr="Što nudimo">What we offer</a><a class="opt" href="#projects" data-hr="Projekti">Projects</a><a class="opt" href="#studio" data-hr="Studiji">Studios</a><a href="#contact" data-hr="Kontakt">Contact</a><span class="lang" role="group" aria-label="Jezik / Language"><button type="button" data-set="hr" lang="hr" aria-pressed="false" aria-label="Hrvatski">HR</button><i aria-hidden="true"></i><button type="button" data-set="en" lang="en" aria-pressed="true" aria-label="English">EN</button></span></nav>
 </div></header>
 
 <main>
@@ -252,6 +283,114 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="card"><a href="https://mpa.markobosko.org" target="_blank" rel="noopener"><div class="ph empty">Mantreshwar Percussions Academy</div><div class="pad"><div class="kind" data-hr="Poučavanje · ritam">Teaching · rhythm</div><h3>MPA Academy</h3><p data-hr="Online satovi okvirnog bubnja, s laboratorijem vježbi za ritmove, naglaske i brzine.">Online frame drum lessons, with an exercise lab for rhythms, accents and speeds.</p></div></a></div>
     <div class="card"><a href="https://suno.com/@mantreshvar" target="_blank" rel="noopener"><div class="ph empty" data-hr="Mantreshvar na Sunu">Mantreshvar on Suno</div><div class="pad"><div class="kind" data-hr="Glazba">Music</div><h3>Mantreshvar</h3><p data-hr="Autorske skladbe napisane i producirane uz AI, uz world organic house setove DJ-a Mantre.">Original tracks written and produced with AI, alongside DJ Mantra's world organic house sets.</p></div></a></div>
   </div>
+</div></section>
+
+<section id="concepts"><div class="wrap">
+  <p class="eyebrow" data-hr="U razvoju">In development</p>
+  <h2 data-hr="Koncepti">Concepts</h2>
+  <p class="intro" data-hr="Tri projekta na kojima radimo. Još nisu gotovi: ovo je ideja kakvi će biti.">Three projects we are working on. They are not finished yet: this is the idea of what they will be.</p>
+  <div class="grid proj">
+    <div class="card"><a href="https://therapies.markobosko.org/" target="_blank" rel="noopener"><div class="ph"><img src="/img/concept-therapy.jpg" alt="A projected underwater room with a person in a wheelchair" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Koncept">Concept</div><h3 data-hr="Soba za terapiju pod morem">A therapy room under the sea</h3><p data-hr="Soba za djecu i odrasle s teškoćama u razvoju i invaliditetom. Četiri zida postaju podvodni greben, zvuk dolazi iz cijele sobe, a soba odgovara na pokret, dodir i glas ribama, svjetlom i glazbom. Napisano kao prijedlog za fakultet edukacijsko-rehabilitacijskih znanosti.">A room for children and adults with disabilities. Four walls become an underwater reef, the sound comes from the whole room, and the room answers a movement, a touch or a voice with fish, light and music. Written as a proposal for a faculty of rehabilitation sciences.</p></div></a></div>
+    <div class="card"><div class="nolink"><div class="ph"><img src="/img/concept-movement.jpg" alt="A mover filmed by several cameras on tripods" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Koncept">Concept</div><h3 data-hr="Pokret iz svih kutova">Movement from every angle</h3><p data-hr="Nekoliko kamera oko otvorenog poda snima pokret sa svih strana u isto vrijeme. Iz snimaka nastaje jedan kostur u 3D-u, pa učitelj i učenik vide stav, pad ili val kroz kralježnicu iz bilo kojeg kuta, jedno uz drugo.">Several cameras around an open floor film a mover from every side at once. The recordings become one skeleton in 3D, so a teacher and a student can see a stance, a fall or a wave through the spine from any angle, side by side.</p></div></div></div>
+    <div class="card"><a href="https://room.markobosko.org/" target="_blank" rel="noopener"><div class="ph"><img src="/img/concept-meditation.jpg" alt="A woman meditating at home beside a phone and a singing bowl" loading="lazy"></div><div class="pad"><div class="kind" data-hr="Koncept">Concept</div><h3>Chakra and Elements Toning</h3><p data-hr="Aplikacija za meditaciju na Androidu: pjevaj jedan vokal s melodijom, A, U, I, O ili OM, i pusti da te zvuk i sporo svjetlo odnesu. Radi bez interneta i bez računa.">A meditation app for Android: sing one vowel with the melody, A, U, I, O or OM, and let the sound and the slow light carry you. It works offline and without an account.</p></div></a></div>
+  </div>
+  <p class="note small" data-hr="Slike su vizualizacije napravljene umjetnom inteligencijom, ne fotografije.">The pictures are visualisations made with AI, not photographs.</p>
+</div></section>
+
+<section id="studio"><div class="wrap">
+  <p class="eyebrow" data-hr="Savjetovanje">Consultation</p>
+  <h2 data-hr="Postava studija">Studio setup</h2>
+  <p class="intro" data-hr="Planiramo studije i pomažemo ih postaviti: što kupiti, gdje stoji i kako se spaja, da snimate od prvog dana. Dva primjera onoga što dobijete.">We plan studios and help set them up: what to buy, where it stands and how it is wired, so you record from the first day. Two examples of what you get.</p>
+  <div class="cons">
+    <div>
+      <div class="cpics two"><img src="/img/concept-studio-booth.jpg" alt="A voice booth of C-stands and sound blankets with a lantern light" loading="lazy"><img src="/img/concept-studio-camera.jpg" alt="A white camera corner with a chair, light and an overhead microphone" loading="lazy"></div>
+      <div class="kind" data-hr="Primjer postave studija">Example studio setup</div>
+      <h3 data-hr="Kabina za glas i kut za kameru">A voice booth and a camera corner</h3>
+      <p data-hr="Tiha kabina od četiri C-stalka i zvučnih deka za glas i audio knjige, svjetlo odozgo, i bijeli kut za govor u kameru koji koristi isto svjetlo, mikrofon i snimač. Svaki komad ima svoje mjesto u sobi i svoj popis za kupnju.">A quiet booth of four C-stands and sound blankets for voice and audiobooks, a light from above, and a white corner for speaking to camera that uses the same light, microphone and recorder. Every piece has its place in the room and its shopping list.</p>
+      <details class="gear">
+      <summary data-hr="Popis opreme">Gear list</summary>
+          <h4 data-hr="Kabina za glas">Voice booth</h4>
+          <ul>
+            <li>amaran Lantern 90<span class="sh"><a href="https://www.aviteh.hr/amaran-lantern-90.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>amaran Ray 120c<span class="sh"><a href="https://www.aviteh.hr/amaran-ray-120c.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>5× Avenger C-Stand Kit 33<span class="sh"><a href="https://www.aviteh.hr/avenger-a2033fkit-c-stand-kit-33-chrome.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>4× <span data-hr="zvučna deka s ušicama">sound blanket with grommets</span><span class="sh"><a class="aff" href="https://www.amazon.de/dp/B07W7XQ8V7?tag=markomantresh-21" target="_blank" rel="sponsored noopener">Amazon*</a></span></li>
+            <li>RØDE NT2-A<span class="sh"><a href="https://www.aviteh.hr/rode-nt2-a-microphone.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>RØDE PSA1<span class="sh"><a href="https://www.aviteh.hr/rode-psa1.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>Zoom F3<span class="sh"><a href="https://www.aviteh.hr/zoom-f3.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>SmallRig CT210<span class="sh"><a href="https://www.aviteh.hr/smallrig-video-tripod-kit-ct210-4475.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>5× Caruba Sandbag<span class="sh"><a href="https://www.aviteh.hr/caruba-sandbag-blue-black.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+          </ul>
+          <h4 data-hr="Kut za kameru (svjetlo, mikrofon i snimač iz kabine)">Camera corner (light, microphone and recorder from the booth)</h4>
+          <ul>
+            <li>Colorama Colorvinyl 2,75 × 6 m<span class="sh"><a href="https://www.studio-ausruestung.de/studio/hintergrund-fuer-fotografie-video/kunststoffhintergrund-fuer-foto-video/1683/colorama-vinylhintergrund-275x600cm-weiss/white" target="_blank" rel="noopener">studio-ausruestung.de</a></span></li>
+            <li>Bresser BR-BS310 PRO<span class="sh"><a href="https://www.aviteh.hr/bresser-br-bs310-pro-background-support-300-x-310-cm-for-heavy-studio-background.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>K&amp;M 21021 Overhead<span class="sh"><a href="https://www.aviteh.hr/k-m-21021-overhead-microphone-stand.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+            <li>3× Caruba Sandbag<span class="sh"><a href="https://www.aviteh.hr/caruba-sandbag-blue-black.html" target="_blank" rel="noopener">Aviteh</a></span></li>
+          </ul>
+      </details>
+    </div>
+    <div>
+      <div class="cpics"><img src="/img/concept-band-box.jpg" alt="A rack case on wheels with a digital mixer in a drawer" loading="lazy"></div>
+      <div class="kind" data-hr="Za bendove na turneji">For travelling bands</div>
+      <h3 data-hr="Studio u jednoj kutiji">A one-box studio</h3>
+      <p data-hr="Sve što bendu treba za koncert i snimanje u jednom racku na kotačima: digitalna mikseta u ladici, mikrofoni i DI kutije u spužvi, numerirani kabeli i mrežna zmija, pa od pozornice do miksete ide jedan kabel. Otvorite, uključite, svirajte.">Everything a band needs for a concert and a recording in one rack on wheels: the digital mixer in a drawer, the microphones and DI boxes in foam, numbered cables and a network snake, so one cable runs from the stage to the mixer. Open it, plug in, play.</p>
+      <details class="gear">
+      <summary data-hr="Popis opreme">Gear list</summary>
+          <h4 data-hr="Rack i mikseta">The rack and the mixer</h4>
+          <ul>
+            <li>Flyht Pro Rack 12U Live 45 Wheels<span class="sh"><a href="https://www.thomann.de/de/flyht_pro_rack_12u_live_45_wheels.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>Allen &amp; Heath CQ12T<span class="sh"><a href="https://www.thomann.de/de/allen_heath_cq12t.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>Thon Rackdrawer 1U<span class="sh"><a href="https://www.thomann.de/de/thon_rackdrawer_1.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>2× Flyht Pro Rack Drawer 3U<span class="sh"><a href="https://www.thomann.de/de/flyht_pro_rack_drawer_19_3u_alu_38_cm.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>2× Flyht Pro Rack Drawer 2U<span class="sh"><a href="https://www.thomann.de/de/flyht_pro_rack_drawer_19_2u_alu_38_cm.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>the t.racks Power 8 S USB<span class="sh"><a href="https://www.thomann.de/de/the_t_racks_power_8_s_usb.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>5× Thon rack drawer mat<span class="sh"><a href="https://www.thomann.de/de/thon_rack_drawer_mat.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+          </ul>
+          <h4 data-hr="Mikrofoni i DI kutije">Microphones and DI boxes</h4>
+          <ul>
+            <li>5× Shure SM58<span class="sh"><a href="https://www.thomann.de/de/shure_sm58.htm" target="_blank" rel="noopener">Thomann</a><a class="aff" href="https://www.amazon.de/dp/B000CZ0R42?tag=markomantresh-21" target="_blank" rel="sponsored noopener">Amazon*</a></span></li>
+            <li>2× Shure SM57<span class="sh"><a href="https://www.thomann.de/de/shure_sm57_lc.htm" target="_blank" rel="noopener">Thomann</a><a class="aff" href="https://www.amazon.de/dp/B0000AQRST?tag=markomantresh-21" target="_blank" rel="sponsored noopener">Amazon*</a></span></li>
+            <li>3× BSS AR133<span class="sh"><a href="https://www.thomann.de/de/bss_ar133.htm" target="_blank" rel="noopener">Thomann</a><a class="aff" href="https://www.amazon.de/dp/B00QTIAXWW?tag=markomantresh-21" target="_blank" rel="sponsored noopener">Amazon*</a></span></li>
+            <li>2× XVive U3C<span class="sh"><a href="https://www.thomann.de/de/xvive_u3c_microphone_wireless_system.htm" target="_blank" rel="noopener">Thomann</a><a class="aff" href="https://www.amazon.de/dp/B07X5BYBNW?tag=markomantresh-21" target="_blank" rel="sponsored noopener">Amazon*</a></span></li>
+            <li>2× Audio-Technica ATM350U<span class="sh"><a href="https://www.thomann.de/de/audio_technica_atm350u.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>2× Audio-Technica AT8444<span class="sh"><a href="https://www.thomann.de/de/audio_technica_at8444.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>Audio-Technica ATM350D<span class="sh"><a href="https://www.thomann.de/de/audio_technica_atm350d.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+          </ul>
+          <h4 data-hr="Stalci">Stands</h4>
+          <ul>
+            <li>5× K&amp;M 210/9<span class="sh"><a href="https://www.thomann.de/de/km_210-9_stativ.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>2× K&amp;M 25900<span class="sh"><a href="https://www.thomann.de/de/km_25900_basaltgrau.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+          </ul>
+          <h4 data-hr="Mrežna zmija i kabeli">Network snake and cables</h4>
+          <ul>
+            <li>3× the sssnake Cat Snake 3FB<span class="sh"><a href="https://www.thomann.de/de/the_sssnake_cat_snake_3fb.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>the sssnake Cat Snake 3MB<span class="sh"><a href="https://www.thomann.de/de/the_sssnake_cat_snake_3mb.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>3× the sssnake Cat Snake 3MC<span class="sh"><a href="https://www.thomann.de/de/the_sssnake_cat_snake_3mc.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>the sssnake Cat Snake 3FC<span class="sh"><a href="https://www.thomann.de/de/the_sssnake_cat_snake_3fc.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>4× pro snake CAT6E 10 m<span class="sh"><a href="https://www.thomann.de/de/pro_snake_cat6e_cc_cable_100m_red.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>10× pro snake TPM XLR 2 m<span class="sh"><a href="https://www.thomann.de/de/pro_snake_tpm_20_cc_micro_cable_heavebl.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>4× pro snake TPM XLR 5 m<span class="sh"><a href="https://www.thomann.de/de/pro_snake_tpm_50_cc_micro_cable_green.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>3× pro snake TPI 3 m<span class="sh"><a href="https://www.thomann.de/de/pro_snake_tpi_3.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+            <li>2× Thomann V2020<span class="sh"><a href="https://www.thomann.de/de/thomann_v2020.htm" target="_blank" rel="noopener">Thomann</a></span></li>
+          </ul>
+      </details>
+    </div>
+  </div>
+  <p class="note small" data-hr="Poveznice označene s &lt;b&gt;Amazon*&lt;/b&gt; su partnerske: kao Amazon Associate zarađujemo od kvalificiranih kupnji, bez dodatnog troška za vas. Ostale poveznice na trgovine su obične. Slike su vizualizacije napravljene umjetnom inteligencijom.">Links marked <b>Amazon*</b> are affiliate links: as an Amazon Associate we earn from qualifying purchases, at no extra cost to you. The other shop links are plain links. The pictures are visualisations made with AI.</p>
+  <div class="track">
+    <h3 data-hr="Studiji koje smo pomogli izgraditi">Studios we helped build</h3>
+    <ul>
+      <li><b>Auroville</b><span data-hr="Izgradio studio u Aurovilleu.">Built a studio in Auroville.</span></li>
+      <li><b data-hr="RTL Hrvatska">RTL Croatia</b><span data-hr="Pomagao u izgradnji studija, od samog početka.">Helped build the studio, there from the start.</span></li>
+      <li><b>Phenomena, Zagreb</b><span data-hr="Pomagao u izgradnji produkcijskog studija.">Helped build the production studio.</span></li>
+      <li><b>Kanal Ri, Rijeka</b><span data-hr="Pomagao u izgradnji, od samog početka.">Helped build it, there from the start.</span></li>
+      <li><b>Disco Boom, Kukljica</b><span data-hr="Sa 16 godina pomagao postaviti tehniku dok je ondje bio DJ.">Helped build the technology while DJing there at 16.</span></li>
+    </ul>
+    <!-- SLOT (14.12.2026): picture of young Marko DJing in Disco Boom, img/disco_boom_1986.jpg, comes from the master session. -->
+  </div>
+  <div class="book"><a class="btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;?subject=Studio%20consultation" data-hr="Rezervirajte savjetovanje">Book a consultation</a><p class="note" data-hr="Napišite nam kakav je prostor i što želite snimati, pa vam predložimo postavu.">Tell us about the room and what you want to record, and we will suggest a setup.</p></div>
+  <p class="note small"><a href="https://studiosetup.markobosko.org/" target="_blank" rel="noopener" data-hr="Markov vlastiti studio">Marko's own studio</a></p>
 </div></section>
 
 <section id="live"><div class="wrap live">
