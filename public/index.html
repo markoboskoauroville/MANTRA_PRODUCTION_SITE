@@ -215,6 +215,21 @@ footer a{color:var(--ink2)}
 .angles{margin-top:48px;scroll-margin-top:90px}.angles h3{font-weight:300;font-size:26px;margin:0 0 20px}.angles p{max-width:70ch;color:var(--ink2);margin:22px 0 0}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.figs figure{margin:0}.figs img{width:100%;aspect-ratio:20/21;object-fit:cover;border-radius:3px;display:block}.figs figcaption{font-size:14px;color:var(--ink3);margin-top:10px}
 @media(max-width:760px){.figs{grid-template-columns:1fr}}
+/* Recommended camera stand: Manfrotto XPRO Video Monopod+ (20.12.2026) */
+.tripod-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.tripod-pics figure{margin:0}
+.tripod-pics img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#fff;border-radius:3px}
+.tripod-pics figcaption{margin-top:10px;font:600 10.5px/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.tripod-credit{margin:14px 0 clamp(40px,5vw,64px)!important;padding-top:0!important;border-top:0!important}
+.tripod-h{font-weight:300;letter-spacing:-.02em;font-size:26px;margin-bottom:12px}
+.tripod-p{max-width:44em;color:var(--ink2);margin:0 0 clamp(32px,4vw,48px)}
+.tripod-specs li b{font-weight:600}
+.tripod-warn{margin-top:clamp(40px,5vw,56px);max-width:44em;padding:18px 0 18px 22px;border-left:2px solid var(--gold);color:var(--ink2);font-size:15.5px}
+.tripod-warn b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+.tripod-links{list-style:none;padding:0;margin:clamp(32px,4vw,48px) 0 0}
+.tripod-links li{padding:10px 0;border-top:1px solid var(--line)}
+@media(min-width:761px){.tripod-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}.tripod-pics{max-width:900px}}
+@media(max-width:760px){.tripod-h{font-size:23px}.tripod-pics figcaption{font-size:9.5px;letter-spacing:.12em}}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -432,6 +447,51 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <h2 data-hr="Recite nam što stvarate">Tell us what you are making</h2>
   <p class="intro" data-hr="Dovoljna je kratka poruka: što imate, što biste željeli i do kada.">A short message is enough: what you have, what you would like, and by when.</p>
   <a class="btn" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;?subject=Mantra%20Production">&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;</a>
+</div></section>
+
+<section id="tripod"><div class="wrap">
+  <p class="eyebrow" data-hr="Preporuka Mantra Productiona">Mantra Production recommends</p>
+  <h2 data-hr="Stalak za kameru koji preporučujemo: Manfrotto XPRO Video Monopod+">Our recommended camera stand: Manfrotto XPRO Video Monopod+</h2>
+  <p class="intro" data-hr="Oslonac za kameru zamišljen kao stalak za rasvjetu: visok teleskopski stup za snimanje preko glava publike, mala baza nisko uz pod koja nikome ne zaklanja pogled, i dijelovi koji se rastave pa sve stane u malu torbu.">A camera support built on the idea of a light stand: a tall telescopic column to shoot over the heads of the audience, a small base low at the floor that blocks nobody's view, and parts that come apart so it all fits in a small bag.</p>
+  <div class="tripod-pics">
+    <figure><img src="/img/manfrotto-xpro-ready.jpg" alt="Manfrotto XPRO Video Monopod+ with the fluid head and the FLUIDTECH base, ready to shoot" loading="lazy" width="600" height="800"><figcaption data-hr="Spreman za snimanje">Ready to shoot</figcaption></figure>
+    <figure><img src="/img/manfrotto-xpro-203cm.jpg" alt="Manfrotto XPRO Video Monopod+ at its full height of 203 cm" loading="lazy" width="600" height="800"><figcaption data-hr="Puna visina, 203 cm">Full height, 203 cm</figcaption></figure>
+    <figure><img src="/img/manfrotto-xpro-closed.jpg" alt="Manfrotto XPRO Video Monopod+ closed, with the feet folded in" loading="lazy" width="600" height="800"><figcaption data-hr="Sklopljen, noge uvučene, 78 cm">Closed, feet folded in, 78 cm</figcaption></figure>
+  </div>
+  <p class="note small tripod-credit" data-hr="Fotografije: Manfrotto.">Photos: Manfrotto.</p>
+
+  <h3 class="tripod-h" data-hr="Zašto smo ga odabrali">Why we chose it</h3>
+  <p class="tripod-p" data-hr="Na događajima snimamo iz publike. Raširene noge stativa zauzimaju mjesto i smetaju ljudima, a stalak za rasvjetu ide visoko s niske baze, ali nije napravljen za kameru. XPRO Monopod+ je tome najbliži od svega što stane u malu torbu: stup od četiri dijela digne kameru na 2 metra, iznad glava, FLUIDTECH baza stoji nisko uz pod, a bazu odvrnete i noge uvučete pa je sklopljen dugačak 78 cm.">At events we film from among the audience. A tripod's spread legs take space and get in people's way; a light stand goes high from a low base but is not made for a camera. Of everything that fits a small bag, the XPRO Monopod+ comes closest: its four-section column lifts the camera to 2 metres, above people's heads, its FLUIDTECH base sits low at the floor, and the base unscrews and the feet fold in, so it closes to 78 cm.</p>
+
+  <div class="grid tripod-grid">
+    <div class="card"><span class="num">01</span><h3 data-hr="Preko glava publike">Over the heads of the audience</h3><p data-hr="Četiri dijela, od 30 mm pri dnu do 19 mm na vrhu, od 78 do 203 cm. Visinu brzo postavite kopčama (flip lock), bez dodatnih šipki.">Four sections, from 30 mm at the bottom to 19 mm at the top, from 78 to 203 cm. Flip locks set the height quickly, with no add-on rods.</p></div>
+    <div class="card"><span class="num">02</span><h3 data-hr="Glava je u kompletu">Head included</h3><p data-hr="U kompletu je fluidna video glava MVH500AH: okret 360°, nagib od −70° do +90°, pločica Manfrotto 500PLONG. Sigurna nosivost 8 kg (UNI/PdR 105:2021).">The kit includes the MVH500AH fluid video head: 360° pan, tilt from −70° to +90°, Manfrotto 500PLONG plate. Safety payload 8 kg (UNI/PdR 105:2021).</p></div>
+    <div class="card"><span class="num">03</span><h3 data-hr="Fluidna baza">Fluid base</h3><p data-hr="FLUIDTECH baza pušta stup da se glatko nagne i okrene u svim smjerovima, za pokrete dok kamera snima.">The FLUIDTECH base lets the column lean and turn smoothly in every direction, for moves while the camera rolls.</p></div>
+    <div class="card"><span class="num">04</span><h3 data-hr="Stane u malu torbu">Fits a small bag</h3><p data-hr="Baza se odvrne sa stupa (navoj 1/4&quot;), a njene tri noge se uvuku. Sklopljen 78 cm, 1,95 kg.">The base unscrews from the column (1/4" thread) and its three feet fold in. 78 cm closed, 1.95 kg.</p></div>
+  </div>
+
+  <div class="track tripod-specs">
+    <h3 data-hr="Specifikacije">Specifications</h3>
+    <ul>
+      <li><b data-hr="Komplet">Kit</b><span data-hr="Manfrotto MVMXPRO500: XPRO video monopod od aluminija s četiri dijela, fluidna glava MVH500AH, FLUIDTECH baza.">Manfrotto MVMXPRO500: XPRO aluminium video monopod with four sections, MVH500AH fluid head, FLUIDTECH base.</span></li>
+      <li><b data-hr="Visina">Height</b><span data-hr="78–203 cm; sklopljen 78 cm.">78–203 cm; 78 cm closed.</span></li>
+      <li><b data-hr="Stup">Column</b><span data-hr="4 dijela, aluminijske cijevi D-profila 30 / 26 / 22,5 / 19 mm, kopče flip lock.">4 sections, aluminium D-profile tubes 30 / 26 / 22.5 / 19 mm, flip locks.</span></li>
+      <li><b data-hr="Težina i nosivost">Weight and load</b><span data-hr="1,95 kg; sigurna nosivost 8 kg.">1.95 kg; 8 kg safety payload.</span></li>
+      <li><b data-hr="Glava">Head</b><span data-hr="Okret 360°, nagib −70° / +90°, gornji navoj 1/4&quot; i 3/8&quot;, pločica 500PLONG.">360° pan, −70° / +90° tilt, 1/4" and 3/8" top screw, 500PLONG plate.</span></li>
+      <li><b data-hr="Baza">Base</b><span data-hr="FLUIDTECH (MVMXPROBASE, prodaje se i zasebno): tri uvlačive noge, odvrne se sa stupa.">FLUIDTECH (MVMXPROBASE, also sold on its own): three retractable feet, unscrews from the column.</span></li>
+    </ul>
+  </div>
+
+  <div class="tripod-warn">
+    <b data-hr="Monopod, a ne stativ koji stoji sam.">A monopod, not a tripod that stands on its own.</b>
+    <span data-hr="Mala baza ga drži uspravnim i mirnim dok ga držite rukom; nije napravljena da sama nosi kameru. Ne ostavljajte ga bez nadzora, osobito na vjetru, u gužvi ili na neravnom tlu.">The small base keeps it upright and steady while your hand is on it; it is not made to hold the camera by itself. Never leave it unattended, especially in wind, in crowds or on uneven ground.</span>
+  </div>
+
+  <ul class="tripod-links">
+    <li><a href="https://www.manfrotto.com/global-de/xpro-video-einbeinstativ-aluminium-mit-kopf-4-segmente-mvmxpro500/" target="_blank" rel="noopener" data-hr="Manfrotto, službena stranica proizvoda MVMXPRO500">Manfrotto, official product page MVMXPRO500</a></li>
+    <li><a href="https://www.foto-erhardt.com/tripods/manfrotto/manfrotto-xpro-video-monopod-alu-4-seg.html" target="_blank" rel="noopener" data-hr="Foto Erhardt, Njemačka: 255,25 € (20. 12. 2026)">Foto Erhardt, Germany: €255.25 (20 Dec 2026)</a></li>
+    <li><a href="https://www.calumet.de/product/manfrotto-xpro-videoeinbeinstativ-mit-mvh500ah-und-fluid-base" target="_blank" rel="noopener" data-hr="Calumet, Njemačka: 266,85 € (20. 12. 2026), 13 trgovina diljem Njemačke">Calumet, Germany: €266.85 (20 Dec 2026), 13 shops across Germany</a></li>
+  </ul>
 </div></section>
 </main>
 
