@@ -215,7 +215,7 @@ footer a{color:var(--ink2)}
 .angles{margin-top:48px;scroll-margin-top:90px}.angles h3{font-weight:300;font-size:26px;margin:0 0 20px}.angles p{max-width:70ch;color:var(--ink2);margin:22px 0 0}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.figs figure{margin:0}.figs img{width:100%;aspect-ratio:20/21;object-fit:cover;border-radius:3px;display:block}.figs figcaption{font-size:14px;color:var(--ink3);margin-top:10px}
 @media(max-width:760px){.figs{grid-template-columns:1fr}}
-/* Recommended camera stand: Sirui SVM system (20.12.2026) */
+/* Recommended camera stands: Sirui SVM and Neewer + Kupo (20.12.2026) */
 .tripod-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
 .tripod-pics figure{margin:0}
 .tripod-pics img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#fff;border-radius:3px}
@@ -230,6 +230,13 @@ footer a{color:var(--ink2)}
 .tripod-links li{padding:10px 0;border-top:1px solid var(--line)}
 @media(min-width:761px){.tripod-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}.tripod-pics{max-width:900px}}
 @media(max-width:760px){.tripod-pics{grid-template-columns:repeat(2,minmax(0,1fr))}.tripod-h{font-size:23px}.tripod-pics figcaption{font-size:9.5px;letter-spacing:.12em}}
+.tripod-setup{margin-top:clamp(48px,6vw,80px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.tripod-setup .kind{font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.tripod-setup .tripod-specs{margin-top:0}
+.tripod-specs li b a{color:var(--ink);text-decoration-color:var(--line2)}
+.tripod-specs li b a:hover{color:#fff}
+@media(min-width:761px){.tripod-pics.five{grid-template-columns:repeat(5,minmax(0,1fr));max-width:1100px}}
+@media(max-width:760px){.tripod-pics.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -451,48 +458,59 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <section id="tripod"><div class="wrap">
   <p class="eyebrow" data-hr="Preporuka Mantra Productiona">Mantra Production recommends</p>
-  <h2 data-hr="Stalak za kameru koji preporučujemo: modularni sustav Sirui SVM">Our recommended camera stand: the Sirui SVM modular system</h2>
-  <p class="intro" data-hr="Oslonac za kameru zamišljen kao stalak za rasvjetu: debeo teleskopski stup od karbona koji kameru digne iznad glava publike, niska baza s pedalom koja nikome ne zaklanja pogled, i dijelovi koji se rastave pa sve stane u torbu.">A camera support built on the idea of a light stand: a thick telescopic carbon column that lifts the camera above the heads of the audience, a low pedal base that blocks nobody's view, and parts that come apart so it all fits in a bag.</p>
-  <div class="tripod-pics">
-    <figure><img src="/img/sirui-svm-with-rod.jpg?v=1" alt="Sirui SVM monopod on its base with the SVM-E extension rod fitted" loading="lazy" width="600" height="600"><figcaption data-hr="Monopod s produžetkom SVM-E">Monopod with the SVM-E rod</figcaption></figure>
-    <figure><img src="/img/sirui-svm-lf-base.jpg?v=1" alt="Sirui SVM-LF tripod base with foot pedal" loading="lazy" width="600" height="600"><figcaption data-hr="Baza s pedalom SVM-LF">SVM-LF pedal base</figcaption></figure>
-    <figure><img src="/img/sirui-svm-e-rod.jpg?v=1" alt="Sirui SVM-E 30 cm carbon extension rod" loading="lazy" width="600" height="600"><figcaption data-hr="Produžetak SVM-E, 30 cm">SVM-E rod, 30 cm</figcaption></figure>
-    <figure><img src="/img/sirui-vh-10-head.jpg?v=1" alt="Sirui VH-10 fluid video head with pan bar" loading="lazy" width="600" height="600"><figcaption data-hr="Fluidna glava VH-10">VH-10 fluid head</figcaption></figure>
+  <h2 data-hr="Dva stalka za kameru koja preporučujemo">Two camera stands we recommend</h2>
+  <p class="intro" data-hr="Na događajima snimamo iz publike. Treba nam ono što ima stalak za rasvjetu: visok, čvrst teleskopski stup koji kameru digne iznad glava, i niska baza uz pod koja nikome ne zaklanja pogled. Sve se mora rastaviti i stati u torbu. Evo dva načina da se to složi, svaki sa svojim prednostima.">At events we film from among the audience. We need what a light stand has: a tall, sturdy telescopic column that lifts the camera above people's heads, and a low base at the floor that blocks nobody's view. Everything has to come apart and fit in a bag. Here are two ways to build it, each with its own strengths.</p>
+
+  <div class="tripod-setup">
+    <p class="kind" data-hr="Postava 1 · lagana">Setup 1 · light</p>
+    <h3 class="tripod-h" data-hr="Sirui SVM: karbonski monopod s bazom s pedalom">Sirui SVM: carbon monopod on a pedal base</h3>
+    <p class="tripod-p" data-hr="Najlakša i najmanja postava. Stup od karbona debljine 36 mm izvuče se u jednom potezu od 83 do 165 cm, produžetak od 30 cm digne kameru na oko dva metra, a baza s pedalom otvorena je 41 cm. Stup, produžetak i baza se razdvoje, sklopljen je 82 cm, ukupno oko 2,7 kg. Baza je mala: držite ga rukom.">The lightest and smallest setup. A 36 mm carbon column extends in one move from 83 to 165 cm, a 30 cm rod lifts the camera to about two metres, and the pedal base opens to 41 cm. Column, rod and base come apart; it closes to 82 cm and weighs about 2.7 kg in all. The base is small: keep a hand on it.</p>
+    <div class="tripod-pics">
+      <figure><img src="/img/sirui-svm-with-rod.jpg?v=1" alt="Sirui SVM monopod on its base with the SVM-E extension rod fitted" loading="lazy" width="600" height="600"><figcaption data-hr="Monopod s produžetkom">Monopod with rod</figcaption></figure>
+      <figure><img src="/img/sirui-svm-lf-base.jpg?v=1" alt="Sirui SVM-LF tripod base with foot pedal" loading="lazy" width="600" height="600"><figcaption data-hr="Baza s pedalom SVM-LF">SVM-LF pedal base</figcaption></figure>
+      <figure><img src="/img/sirui-svm-e-rod.jpg?v=1" alt="Sirui SVM-E 30 cm carbon extension rod" loading="lazy" width="600" height="600"><figcaption data-hr="Produžetak SVM-E">SVM-E rod</figcaption></figure>
+      <figure><img src="/img/sirui-vh-10-head.jpg?v=1" alt="Sirui VH-10 fluid video head with pan bar" loading="lazy" width="600" height="600"><figcaption data-hr="Glava VH-10">VH-10 head</figcaption></figure>
+    </div>
+    <p class="note small tripod-credit" data-hr="Fotografije: Sirui.">Photos: Sirui.</p>
+    <div class="track tripod-specs">
+      <ul>
+        <li><b><a href="https://store.sirui.com/de-fr/products/sirui-svm-rapid-system-one-step-height-adjustment-modular-monopod?variant=46350671380706" target="_blank" rel="noopener">Sirui SVM-165P</a></b><span data-hr="Karbonski monopod s bazom SVM-LF s pedalom (komplet). Tri dijela, cijev 36 do 24 mm; sklopljen 82 cm; 83–165 cm; 1,58 kg; nosivost 10 kg. Pedala otpušta nagib do 20° i okret od 360°. 199 €.">Carbon monopod with the SVM-LF pedal base (kit). Three sections, tubes 36 to 24 mm; 82 cm closed; 83–165 cm; 1.58 kg; 10 kg load. The pedal frees up to 20° of tilt and a 360° turn. €199.</span></li>
+        <li><b><a href="https://store.sirui.com/de-fr/products/sirui-svm-rapid-system-one-step-height-adjustment-modular-monopod?variant=44766977130722" target="_blank" rel="noopener">Sirui SVM-E</a></b><span data-hr="Produžna šipka od karbona: 32 cm, cijev 32 mm, 0,17 kg, nosivost 10 kg; dodaje 30 cm visine. 32,90 €. Sirui ne navodi smije li se spojiti više njih.">Carbon extension rod: 32 cm, 32 mm tube, 0.17 kg, 10 kg load; adds 30 cm of height. €32.90. Sirui does not say whether several may be stacked.</span></li>
+        <li><b><a href="https://store.sirui.com/de-fr/products/sirui-vh-10-fluid-videokopf-mit-schnellwechselplatte" target="_blank" rel="noopener">Sirui VH-10</a></b><span data-hr="Fluidna video glava s brzom pločicom: nosivost 6 kg (13,2 lb), 0,92 kg. 169 €.">Fluid video head with quick-release plate: 6 kg (13.2 lb) load, 0.92 kg. €169.</span></li>
+        <li><b data-hr="Ukupno">Total</b><span data-hr="400,90 € u Siruijevoj europskoj trgovini (20. 12. 2026). Kamera na oko 2,05 m (naša procjena). Baza SVM-LF već je u kompletu.">€400.90 at Sirui's European store (20 Dec 2026). Camera at about 2.05 m (our estimate). The SVM-LF base is already in the kit.</span></li>
+      </ul>
+    </div>
   </div>
-  <p class="note small tripod-credit" data-hr="Fotografije: Sirui.">Photos: Sirui.</p>
 
-  <h3 class="tripod-h" data-hr="Zašto smo ga odabrali">Why we chose it</h3>
-  <p class="tripod-p" data-hr="Na događajima snimamo iz publike. Raširene noge stativa zauzimaju mjesto i smetaju ljudima, a stalak za rasvjetu ide visoko s niske baze, ali nije napravljen za kameru. Siruijev sustav SVM spaja oboje: stup od karbona debljine 36 mm izvuče se u jednom potezu, produžetak od 30 cm podigne kameru na oko dva metra, a niska baza s pedalom ostaje uz pod. Stup, produžetak i baza se razdvoje, pa je sklopljen dugačak 82 cm.">At events we film from among the audience. A tripod's spread legs take space and get in people's way; a light stand goes high from a low base but is not made for a camera. Sirui's SVM system combines the two: a 36 mm carbon column that extends in one move, a 30 cm rod that lifts the camera to about two metres, and a low pedal base that stays at the floor. Column, rod and base come apart, so it closes to 82 cm.</p>
-
-  <div class="grid tripod-grid">
-    <div class="card"><span class="num">01</span><h3 data-hr="Visina u jednom potezu">Height in one move</h3><p data-hr="Jedan okret prstena otpušta i zaključava sva tri dijela stupa odjednom, od 83 do 165 cm. Produžetak SVM-E dodaje 30 cm, za kameru na oko 2 metra.">One twist of the lock releases and locks all three sections of the column at once, from 83 to 165 cm. The SVM-E rod adds 30 cm, for a camera at about 2 metres.</p></div>
-    <div class="card"><span class="num">02</span><h3 data-hr="Niska baza s pedalom">Low pedal base</h3><p data-hr="Baza SVM-LF otvorena je 41 cm u promjeru i stoji nisko uz pod. Nagazite pedalu i stup se nagne do 20° i okrene za 360°; nagazite ponovno i zaključan je.">The SVM-LF base opens to 41 cm across and sits low at the floor. Step on the pedal and the column leans up to 20° and turns 360°; step again and it locks.</p></div>
-    <div class="card"><span class="num">03</span><h3 data-hr="Fluidna glava za 6 kg">Fluid head for 6 kg</h3><p data-hr="Glava VH-10 nosi 6 kg, ima stalnu oprugu za protutežu, podesiv otpor nagiba i odvojene kočnice za okret i nagib. Stup i baza nose 10 kg.">The VH-10 head carries 6 kg, with a fixed spring counterbalance, variable tilt drag and separate pan and tilt locks. Column and base carry 10 kg.</p></div>
-    <div class="card"><span class="num">04</span><h3 data-hr="Stane u torbu">Fits in a bag</h3><p data-hr="Stup, produžetak i baza se razdvoje bez alata. Sklopljen stup je 82 cm, produžetak 32 cm, baza 23 cm.">Column, rod and base come apart without tools. The closed column is 82 cm, the rod 32 cm, the base 23 cm.</p></div>
-  </div>
-
-  <div class="track tripod-specs">
-    <h3 data-hr="Dijelovi i cijene">Parts and prices</h3>
-    <ul>
-      <li><b>Sirui SVM-165P</b><span data-hr="Karbonski monopod s bazom SVM-LF s pedalom (komplet). Tri dijela, cijev 36 do 24 mm; sklopljen 82 cm; 83–165 cm; 1,58 kg; nosivost 10 kg. 199 € u Siruijevoj trgovini.">Carbon monopod with the SVM-LF pedal base (kit). Three sections, tubes 36 to 24 mm; 82 cm closed; 83–165 cm; 1.58 kg; 10 kg load. €199 at Sirui's store.</span></li>
-      <li><b>Sirui SVM-E</b><span data-hr="Produžna šipka od karbona. Dugačka 32 cm, cijev 32 mm, 0,17 kg, nosivost 10 kg; dodaje 30 cm visine. 32,90 €.">Carbon extension rod. 32 cm long, 32 mm tube, 0.17 kg, 10 kg load; adds 30 cm of height. €32.90.</span></li>
-      <li><b>Sirui VH-10</b><span data-hr="Fluidna video glava s brzom pločicom. Nosivost 6 kg (13,2 lb), 0,92 kg. 169 €.">Fluid video head with quick-release plate. 6 kg (13.2 lb) load, 0.92 kg. €169.</span></li>
-      <li><b data-hr="Ukupno">Total</b><span data-hr="400,90 € u Siruijevoj europskoj trgovini (20. 12. 2026). Kamera na oko 2,05 m (naša procjena: 165 cm + 30 cm produžetak + glava). Baza SVM-LF već je u kompletu, ne kupujte je posebno.">€400.90 at Sirui's European store (20 Dec 2026). Camera at about 2.05 m (our estimate: 165 cm + 30 cm rod + head). The SVM-LF base is already in the kit; do not buy it separately.</span></li>
-    </ul>
+  <div class="tripod-setup">
+    <p class="kind" data-hr="Postava 2 · stabilna">Setup 2 · stable</p>
+    <h3 class="tripod-h" data-hr="Neewer baza na kotačima sa stupom C-stalka">Neewer rolling base with a C-stand column</h3>
+    <p class="tripod-p" data-hr="Pravi stalak za rasvjetu, preuređen za kameru. Široka čelična baza na kotačima nosi debeli stup C-stalka od tri dijela; s produžetkom od 28 cm kamera je na oko dva metra. Baza je skoro dvostruko šira od Siruijeve, pa stoji mnogo mirnije. Noge baze se preklope na 44 × 20 cm, a najduži dio je stup od 69 cm. Teža je od prve postave i treba joj srednja torba.">A real light stand, adapted for a camera. A wide steel rolling base carries a thick three-section C-stand column; with a 28 cm extension the camera sits at about two metres. The base is almost twice as wide as Sirui's, so it stands much more steadily. The base legs fold to 44 × 20 cm, and the longest piece is the 69 cm column. It is heavier than setup 1 and needs a medium bag.</p>
+    <div class="tripod-pics five">
+      <figure><img src="/img/neewer-st002-base.jpg?v=1" alt="NEEWER ST002 stainless steel rolling stand base" loading="lazy" width="600" height="600"><figcaption data-hr="Baza Neewer ST002">Neewer ST002 base</figcaption></figure>
+      <figure><img src="/img/neewer-st002-folded.jpg?v=1" alt="NEEWER ST002 base with the legs folded, carried in one hand" loading="lazy" width="600" height="600"><figcaption data-hr="Sklopljena, 44 × 20 cm">Folded, 44 × 20 cm</figcaption></figure>
+      <figure><img src="/img/kupo-ks705011-column.jpg?v=1" alt="Kupo KS705011 C-stand riser column" loading="lazy" width="600" height="600"><figcaption data-hr="Stup Kupo KS705011">Kupo KS705011 column</figcaption></figure>
+      <figure><img src="/img/avenger-c622-extension.jpg?v=1" alt="Avenger C622 junior stand extension with baby pin" loading="lazy" width="600" height="600"><figcaption data-hr="Produžetak Avenger C622">Avenger C622 extension</figcaption></figure>
+      <figure><img src="/img/manfrotto-014-38-adapter.jpg?v=1" alt="Manfrotto 014-38 adapter from a 5/8 inch stand pin to a 3/8 inch screw" loading="lazy" width="600" height="600"><figcaption data-hr="Adapter Manfrotto 014-38">Manfrotto 014-38 adapter</figcaption></figure>
+    </div>
+    <p class="note small tripod-credit" data-hr="Fotografije: Neewer, Kupo, Manfrotto (Avenger).">Photos: Neewer, Kupo, Manfrotto (Avenger).</p>
+    <div class="track tripod-specs">
+      <ul>
+        <li><b><a href="https://eu.neewer.com/products/neewer-st002-heavy-duty-stainless-steel-light-stand-66605625" target="_blank" rel="noopener">NEEWER ST002</a></b><span data-hr="Baza od nehrđajućeg čelika na kotačima s kočnicom: Neewer navodi 75 cm promjera i nosivost 75 kg. Noge se preklope na 44 × 20 cm, čelični zatik ih drži otvorenima. Utor 1-1/8&quot; (28 mm) za stupove C-stalka, uz adapter na 5/8&quot;. 109,99 € u Neewerovoj europskoj trgovini.">Stainless steel base on locking casters: Neewer lists a 75 cm footprint and a 75 kg load. The legs fold to 44 × 20 cm; a steel pin holds them open. 1-1/8" (28 mm) socket for C-stand columns, with an adapter to 5/8". €109.99 at Neewer's European store.</span></li>
+        <li><b><a href="https://kupogrip.com/kupo-c-stand-riser-column-20in-black" target="_blank" rel="noopener">Kupo KS705011</a></b><span data-hr="Stup C-stalka od 20&quot;, isti kao na Kupovim C-stalcima: tri dijela, donji 35 mm; 69 cm sklopljen, 147 cm izvučen; 2,85 kg. Dolje zatik 1-1/8&quot; koji ulazi u bazu, gore zatik 5/8&quot;.">20" C-stand riser column, the one Kupo's C-stands use: three sections, 35 mm at the bottom; 69 cm closed, 147 cm extended; 2.85 kg. A 1-1/8" pin below that goes into the base, a 5/8" pin on top.</span></li>
+        <li><b><a href="https://www.manfrotto.com/global-en/universal-head-extension-small-c622/" target="_blank" rel="noopener">Avenger C622</a></b><span data-hr="Čelični produžetak od 28 cm, po izboru: dolje zatik 1-1/8&quot;, gore utor 1-1/8&quot; i zatik 5/8&quot;; 1,59 kg. Ide između baze i stupa i dodaje 28 cm.">Steel extension of 28 cm, optional: 1-1/8" pin below, 1-1/8" socket and 5/8" pin on top; 1.59 kg. It goes between the base and the column and adds 28 cm.</span></li>
+        <li><b><a href="https://www.manfrotto.com/global-en/rapid-adapt-converts-5-8-light-stand-tip-17mm-3-8-m-thread-014-38/" target="_blank" rel="noopener">Manfrotto 014-38</a></b><span data-hr="Adapter s utora 5/8&quot; (16 mm) na vijak 3/8&quot;, aluminij, 90 g. Na njega ide video glava.">Adapter from a 5/8" (16 mm) socket to a 3/8" screw, aluminium, 90 g. The video head goes on it.</span></li>
+        <li><b><a href="https://store.sirui.com/de-fr/products/sirui-vh-10-fluid-videokopf-mit-schnellwechselplatte" target="_blank" rel="noopener">Sirui VH-10</a></b><span data-hr="Ista fluidna glava kao u prvoj postavi, 6 kg, 169 €. Odgovara bilo koja glava s utorom 3/8&quot;.">The same fluid head as in setup 1, 6 kg, €169. Any head with a 3/8" socket fits.</span></li>
+        <li><b data-hr="Visina">Height</b><span data-hr="Kamera na oko 1,9–2 m (naša procjena: stup 147 cm + produžetak 28 cm + baza i glava). Neewer ne navodi s kojim stupovima je baza isprobana; oba dijela imaju standardni spoj C-stalka od 1-1/8&quot;, ali provjerite prije kupnje.">Camera at about 1.9–2 m (our estimate: column 147 cm + extension 28 cm + base and head). Neewer does not name the columns its base was tested with; both parts use the standard 1-1/8" C-stand fitting, but check before you buy.</span></li>
+      </ul>
+    </div>
   </div>
 
   <div class="tripod-warn">
-    <b data-hr="Visok stup na maloj bazi: držite ga.">A tall column on a small base: keep a hand on it.</b>
-    <span data-hr="Baza od 41 cm drži monopod uspravnim, ali s kamerom na dva metra i lagani udarac ga može prevrnuti. Sirui navodi samo 5 kg nosivosti kad je baza potpuno otvorena i nagnuta 45°, a ne daje ocjenu za visinu. Koristite jedan produžetak, laganu kameru i vreću s pijeskom na nogama baze, i nikad ga ne ostavljajte bez nadzora u gužvi, na vjetru ili na neravnom tlu. Sirui ne navodi smije li se spojiti više produžetaka jedan na drugi.">The 41 cm base keeps the monopod upright, but with the camera at two metres even a light bump can tip it over. Sirui rates the base for only 5 kg when it is fully open and tilted 45°, and gives no rating for height. Use one rod, a light camera and a sandbag on the base legs, and never leave it unattended in a crowd, in wind or on uneven ground. Sirui does not say whether several rods may be stacked.</span>
+    <b data-hr="Visok stup: osigurajte ga.">A tall column: make it safe.</b>
+    <span data-hr="S kamerom na dva metra i lagani udarac može prevrnuti stalak, osobito Siruijev s bazom od 41 cm. Koristite laganu kameru i vreću s pijeskom na nogama baze, na Neewerovoj bazi zaključajte kotače, i nikad ne ostavljajte stalak bez nadzora u gužvi, na vjetru ili na neravnom tlu.">With the camera at two metres even a light bump can tip a stand over, the Sirui with its 41 cm base most of all. Use a light camera and a sandbag on the base legs, lock the casters on the Neewer base, and never leave the stand unattended in a crowd, in wind or on uneven ground.</span>
   </div>
-
-  <ul class="tripod-links">
-    <li><a href="https://store.sirui.com/de-fr/products/sirui-svm-rapid-system-one-step-height-adjustment-modular-monopod?variant=46350671380706" target="_blank" rel="noopener" data-hr="Sirui: monopod SVM-165P s bazom s pedalom">Sirui: SVM-165P monopod with pedal base</a></li>
-    <li><a href="https://store.sirui.com/de-fr/products/sirui-svm-rapid-system-one-step-height-adjustment-modular-monopod?variant=44766977130722" target="_blank" rel="noopener" data-hr="Sirui: produžna šipka SVM-E, 30 cm">Sirui: SVM-E extension rod, 30 cm</a></li>
-    <li><a href="https://store.sirui.com/de-fr/products/sirui-vh-10-fluid-videokopf-mit-schnellwechselplatte" target="_blank" rel="noopener" data-hr="Sirui: fluidna video glava VH-10">Sirui: VH-10 fluid video head</a></li>
-    <li><a href="https://store.sirui.com/de-fr/products/sirui-svm-rapid-system-one-step-height-adjustment-modular-monopod?variant=46349929611490" target="_blank" rel="noopener" data-hr="Sirui: baza s pedalom SVM-LF (zasebno, kao rezervni dio)">Sirui: SVM-LF pedal base (on its own, as a spare)</a></li>
-  </ul>
-  <p class="note small" data-hr="Službeni zastupnik Sirui za Njemačku i Austriju je SIRUI Optical GmbH, Ernst-Augustin-Straße 1a, 12489 Berlin, prema &lt;a href=&quot;https://www.sirui.com/distribution.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Siruijevu popisu zastupnika&lt;/a&gt;.">Sirui's official representative for Germany and Austria is SIRUI Optical GmbH, Ernst-Augustin-Straße 1a, 12489 Berlin, according to <a href="https://www.sirui.com/distribution.html" target="_blank" rel="noopener">Sirui's list of dealers</a>.</p>
+  <p class="note small" data-hr="Cijene 20. 12. 2026. Službeni zastupnik Sirui za Njemačku i Austriju je SIRUI Optical GmbH, Ernst-Augustin-Straße 1a, 12489 Berlin, prema &lt;a href=&quot;https://www.sirui.com/distribution.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Siruijevu popisu zastupnika&lt;/a&gt;.">Prices as of 20 Dec 2026. Sirui's official representative for Germany and Austria is SIRUI Optical GmbH, Ernst-Augustin-Straße 1a, 12489 Berlin, according to <a href="https://www.sirui.com/distribution.html" target="_blank" rel="noopener">Sirui's list of dealers</a>.</p>
 </div></section>
 </main>
 
