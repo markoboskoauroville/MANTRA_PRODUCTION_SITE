@@ -248,6 +248,17 @@ footer a{color:var(--ink2)}
 #logo{scroll-margin-top:72px}
 @media(min-width:761px){.signs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1100px){.signs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* End credits (24.12.2026): the two house cards under the explanation, each with its download */
+.credits{margin-top:clamp(40px,5vw,64px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.credits h3{font-weight:300;letter-spacing:-.02em;font-size:26px;margin-bottom:12px}
+.credits>p{max-width:44em;color:var(--ink2);margin:0 0 32px}
+.credits-pair{display:grid;gap:48px}
+.credits figure{margin:0}
+.credits img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:3px;outline:1px solid var(--line2);outline-offset:-1px}
+.credits figcaption{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px;font:600 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--ink2)}
+.credits .btn.ghost{margin:0}
+@media(min-width:761px){.credits-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,32px)}}
+@media(max-width:760px){.credits h3{font-size:23px}}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -471,6 +482,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="card"><div class="sg" aria-hidden="true">Ρ</div><h3 data-hr="P je grčko slovo ro">P is the Greek Rho</h3><p data-hr="Veliko slovo ro izgleda kao latinično P. Malo slovo ρ u fizici označava gustoću, u statistici korelaciju, a u geometriji polumjer kruga: koliko je nešto ispunjeno, kako se dvije stvari kreću zajedno i koliko su daleko od središta.">The capital Rho looks like the Latin P. Its small form ρ stands for density in physics, for correlation in statistics and for the radius of a circle: how full a thing is, how two things move together, and how far they are from the centre.</p></div>
     <div class="card"><div class="sg" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 1880 170"><use href="#drum_edge_left"/><use href="#drum_edge_right"/></svg></div><h3 data-hr="Rub bubnja">The edge of a drum</h3><p data-hr="Linija iznad imena rub je okvirnog bubnja, širok koliko i ime. Mantra Production dolazi iz ritma: Marko Boško svira okvirni bubanj.">The line above the name is the rim of a frame drum, as wide as the name. Mantra Production comes from rhythm: Marko Boško is a frame drum player.</p></div>
     <div class="card"><div class="sg" aria-hidden="true"><svg class="suns" xmlns="http://www.w3.org/2000/svg" viewBox="810 62 380 68"><use href="#dot_ember"/><use href="#dot_brass"/><use href="#dot_cream"/></svg></div><h3 data-hr="Tri sunca">Three suns</h3><p data-hr="Izlazak, podne i zalazak. Boje prate dan: narančasta ujutro, svijetlo zlato u podne, crvena navečer, a rub bubnja nosi iste boje slijeva nadesno.">Sunrise, noon and sunset. The colours follow the day: orange in the morning, bright gold at noon, red in the evening, and the edge of the drum carries the same colours from left to right.</p></div>
+  </div>
+  <div class="credits">
+    <h3 data-hr="Odjavna špica">End credits</h3>
+    <p data-hr="Dvije kartice za kraj filma, svijetla i tamna. PNG, 3840 × 2160.">Two cards for the end of a film, one light and one dark. PNG, 3840 × 2160.</p>
+    <div class="credits-pair">
+      <figure><img src="/img/mantra-production-end-credits-cream.png?v=1" alt="Mantra Production end credits card, cream" loading="lazy" width="3840" height="2160"><figcaption><span id="ecn-cream" data-hr="Svijetla">Cream</span><a class="btn ghost" href="/img/mantra-production-end-credits-cream.png?v=1" download="mantra-production-end-credits-cream.png" id="ecd-cream" aria-labelledby="ecd-cream ecn-cream" data-hr="Preuzmi">Download</a></figcaption></figure>
+      <figure><img src="/img/mantra-production-end-credits-dark.png?v=1" alt="Mantra Production end credits card, dark" loading="lazy" width="3840" height="2160"><figcaption><span id="ecn-dark" data-hr="Tamna">Dark</span><a class="btn ghost" href="/img/mantra-production-end-credits-dark.png?v=1" download="mantra-production-end-credits-dark.png" id="ecd-dark" aria-labelledby="ecd-dark ecn-dark" data-hr="Preuzmi">Download</a></figcaption></figure>
+    </div>
   </div>
 </div></section>
 
