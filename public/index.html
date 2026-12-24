@@ -237,6 +237,17 @@ footer a{color:var(--ink2)}
 .tripod-specs li b a:hover{color:#fff}
 @media(min-width:761px){.tripod-pics.five{grid-template-columns:repeat(5,minmax(0,1fr));max-width:1100px}}
 @media(max-width:760px){.tripod-pics.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* The logotype explained (24.12.2026): the big sign drawn from the header's own SVG (use), four cards */
+.logo-big{display:block;width:100%;max-width:760px;height:auto;margin:0 0 clamp(40px,5vw,64px)}
+.signs{display:grid;gap:0 clamp(32px,4vw,64px)}
+.signs .card{padding:28px 0 36px}
+.signs .sg{height:56px;display:flex;align-items:flex-end;margin-bottom:22px;font:200 56px/.8 var(--sans);color:#f2c15c}
+.signs .sg svg{display:block;height:auto;width:100%;max-width:220px}
+.signs .sg svg.suns{max-width:170px}
+.signs h3{font-size:22px;margin-bottom:10px}
+#logo{scroll-margin-top:72px}
+@media(min-width:761px){.signs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.signs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 <script>
 /* The language switch (HR | EN, top right). The page is written in English; every text carries its Croatian in data-hr.
@@ -450,6 +461,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div></section>
 
+<section id="logo"><div class="wrap">
+  <p class="eyebrow" data-hr="Logotip">The logotype</p>
+  <h2 data-hr="Što govori naš znak">What our sign says</h2>
+  <p class="intro" data-hr="Ime je ispisano rukom, u jednom potezu. U njemu su dva grčka slova, a iznad njega rub bubnja i sunce u tri doba dana.">The name is written by hand, in one movement. Inside it are two Greek letters, and above it the edge of a drum and the sun at three hours of the day.</p>
+  <svg class="logo-big" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 620.1" role="img" aria-label="Mantra Production"><use href="#Layer_1"/></svg>
+  <div class="signs">
+    <div class="card"><div class="sg" aria-hidden="true">μ</div><h3 data-hr="M je grčko slovo mi">M is the Greek mu</h3><p data-hr="Prvo slovo je μ, grčko slovo mi. U znanosti μ označava mikro, milijunti dio, i srednju vrijednost mnogih mjerenja: briga za najmanji detalj i za središte.">The first letter is μ, the Greek letter mu. In science μ stands for micro, the millionth part, and for the mean, the middle value of many measurements: care for the smallest detail, and for the centre.</p></div>
+    <div class="card"><div class="sg" aria-hidden="true">Ρ</div><h3 data-hr="P je grčko slovo ro">P is the Greek Rho</h3><p data-hr="Veliko slovo ro izgleda kao latinično P. Malo slovo ρ u fizici označava gustoću, u statistici korelaciju, a u geometriji polumjer kruga: koliko je nešto ispunjeno, kako se dvije stvari kreću zajedno i koliko su daleko od središta.">The capital Rho looks like the Latin P. Its small form ρ stands for density in physics, for correlation in statistics and for the radius of a circle: how full a thing is, how two things move together, and how far they are from the centre.</p></div>
+    <div class="card"><div class="sg" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="60 80 1880 170"><use href="#drum_edge_left"/><use href="#drum_edge_right"/></svg></div><h3 data-hr="Rub bubnja">The edge of a drum</h3><p data-hr="Linija iznad imena rub je okvirnog bubnja, širok koliko i ime. Mantra Production dolazi iz ritma: Marko Boško svira okvirni bubanj.">The line above the name is the rim of a frame drum, as wide as the name. Mantra Production comes from rhythm: Marko Boško is a frame drum player.</p></div>
+    <div class="card"><div class="sg" aria-hidden="true"><svg class="suns" xmlns="http://www.w3.org/2000/svg" viewBox="810 62 380 68"><use href="#dot_ember"/><use href="#dot_brass"/><use href="#dot_cream"/></svg></div><h3 data-hr="Tri sunca">Three suns</h3><p data-hr="Izlazak, podne i zalazak. Boje prate dan: narančasta ujutro, svijetlo zlato u podne, crvena navečer, a rub bubnja nosi iste boje slijeva nadesno.">Sunrise, noon and sunset. The colours follow the day: orange in the morning, bright gold at noon, red in the evening, and the edge of the drum carries the same colours from left to right.</p></div>
+  </div>
+</div></section>
+
 <section id="contact" class="contact"><div class="wrap">
   <p class="eyebrow" data-hr="Kontakt">Contact</p>
   <h2 data-hr="Recite nam što stvarate">Tell us what you are making</h2>
@@ -518,6 +542,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <footer><div class="wrap">
   <span>© 2026 Mantra Productions</span>
+  <span><a href="/#logo" data-hr="O logotipu">About the logotype</a></span>
   <span><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;">&#105;&#110;&#102;&#111;&#64;&#109;&#97;&#110;&#116;&#114;&#97;&#112;&#114;&#111;&#100;&#117;&#99;&#116;&#105;&#111;&#110;&#46;&#111;&#114;&#103;</a><span data-hr=" · Zagreb, Hrvatska i Auroville, Indija · "> · Zagreb, Croatia &amp; Auroville, India · </span><a href="https://markobosko.org">markobosko.org</a></span>
 </div></footer>
 </body>
